@@ -1,0 +1,107 @@
+Clarifications - Queries for Request for Proposal (RFP) for Engagement of Consultant for providing
+consultancy services for Credit Guarantee Scheme -II - NBFCs [RfP No.87/CGTMSE/2021-22 dated October 27, 2021]
+Sr. No. Clause No Page No Clause Query CGTMSE response/clarification
+To study the existing scheme framework and suggest robust We are understand the scope is limited to Please refer the scope document
+risk framework in terms of setting exposure limits, monitoring suggest/recommend robust risk framework for
+mechanism, ringfencing the monitoring tools and templates and assuming that
+scheme with respect to financial sustainability, redesigning development of tools, digitalization and
+1 3.4 11
+policies to align with the Trust overall objective, framing of implementation support is not in the scope.
+processes, tools, templates,
+guidelines and governance structure for the scheme Please confirm our understanding
+On development of operating processes for the assignment We understand that scope is limited to development Please refer the scope document
+and acceptance of the same by CGTMSE and/or enhancement of existing operating
+processes/manuals
+covering the following:
+(i) On-boarding NBFCs (MLIs)
+2 7.2 24
+(ii) Effective exposure management for NBFCs
+(iii) Claim settlement
+(iv) Ring-fencing the portfolio
+Please confirm our understanding
+On development of operating processes for the assignment We are assuming that updations of underwriting Please refer the scope document
+and acceptance of the same by CGTMSE policy and procedures is not in the scope.
+3 7.2 24
+Please confirm our understanding
+On development of operating processes for the assignment Kindly provide an estimate on no. of Based on the scope of the work, all SOPs as
+4 7.2 24 and acceptance of the same by CGTMSE SOPs/operating processes to be developed required needs to be prepared
+Identification and development of mitigation plan for all the We are assuming that validation (as part of the Validations with system is not a part of the scope.
+risks arising from the portal to the operation of CGTMSE usual model validation process) of the CGTMSE’s
+5 7.3 25 internal models is not in the scope
+Please confirm our understanding
+Identification and development of mitigation plan for all the We are assuming that identification of risk and Yes
+risks arising from the portal to the operation of CGTMSE development of mitigation plan is only limited to
+CGS Scheme II for NBFCs
+6 7.3 25
+Please confirm our understanding
+The above scope and deliverables have to be designed, To deliver policy, framework, identification of gaps Please refer the clause no. 4; schedule for
+executed and to be and improvement opportunities and completion of the Task (para 2)
+completed/implemented to the satisfaction of the Trust in 2 updating/development of operating manuals; there
+months’ period from the date of award of contract. would be interdependency on each of the task
+7 4 12 including feedback from stakeholders and hence
+request if you can re-consider the delivery timeline.
+Critical information and timelines; point 3 - Last date and time Request CGTMSE to extend the bid submission by At this stage, extention of bid submission date could
+for bid submission a further 10 working days i.e 1st December 2021 in not be considered. Extention of bid submission date,
+8 5 light of the festive season and key employees being if any of the captioned RFP shall be published on
+on leave CGTMSE website under Tenders section.
+Clause 1.19: Earnest Money Deposit Request CGTMSE to define the timeline for No Change
+The bidder shall submit Earnest Money Deposit (EMD) by returning the EMD for unsuccessful bidders.
+way of Demand Draft of INR 40,000/- (Rupees Forty Suggest following modification:
+Thousand Only) issued by any Scheduled Commercial Bank CGTMSE to refund the EMD of unsuccessful
+in India, in favour of CGTMSE, payable at Mumbai along with bidders upon happening of any of the following
+the bid documents. In case of unsuccessful bidders, EMD will events:
+9 9 be returned on completion of selection process. For the a) Issue of LoI to the successful bidder OR
+successful bidder, EMD will be returned on submission of b) Within 2 months from the date of commercial bid
+Performance bank Guarantee. The earnest money deposit or opening whichever is earlier
+invoked Bank Guarantee amount of a Service Provider may
+be forfeited by the CGTMSE if the service Provider / bidder
+withdraws its bid during the bid validity period.
+Technical evaluation, criteria no 2 Request CGTMSE to modify the clause to include No Change
+The Consultant /Service provider should have undertaken assignments done for global and domestic financial
+similar projects in the past institutions/banks for benchmarking leading
+Similar projects would mean that consultant has worked on practices
+one or more of the following areas as part of a multiple/single
+project:
+1. Provided advisory services to BFSI sector
+10 15(Banks/FIs/NBFCs/Insurance) in development of framework
+for Credit Risk Management and exposure management,
+Credit Model, Risk assessment
+2. Creation of policies and SOPs for Credit Risk
+Department
+3. Working experience with global Credit Fund
+House/Credit Guarantee Scheme for benchmarking leading
+practices
+Technical evaluation, criteria no 3: Full-time professional staff engaged in consulting
+The Consultant should have in- house capability to take up and research (Number of staff) in India:
+assignment on its own but not through any associates. Full- a) >=150 : 15 Marks
+time professional staff engaged exclusively in Financial b) >=150 to < 100 : 10 marks
+11 16 Services consulting (Number of staff) in India: c) < 100 : 0 Marks
+a) >=1000 : 15 Marks
+b) >=250 to < 1000 : 10 Marks
+c) < 250 : 0 Marks
+No Change
+
+Broad terms and conditions, clause 1.4 Pg 12 of the RFP (schedule for completion of tasks) The project needs to be completed as per clause
+The term of this assignment will be for a period of three mentions that the scope and deliverables have to no.4 of the RFP.
+months from the date of the contract and /or can be be designed, executed and to be
+extended for further period on mutual agreement. completed/implemented to the satisfaction of the
+Trust in 2 months’ period from the date of award of
+contract while the broad terms and conditions
+12 21
+section on pg 21 mentions the timelines as 3
+months.
+Request CGTMSE to clarify the timelines for the
+assignment.
+Form F-3 - Outline of the recent experience on assignments Request CGTMSE to review the details needed: Form F-3 - to be read and submitted as below
+of similar nature · Points 2 and 3 are similar, request CGTMSE 1. Sr No
+1. Sr No to clarify 2. Name of Assignment / Project
+2. Name of assignment · CGTMSE to clarify what details are needed in 3. Clients Name
+3. Name of project point 4 4. Cost of Assignment
+4. Trust · CGTMSE to clarify documentation needed for 5. Date of Commencement
+5. Cost of assignment point 8 6. Date of Completion
+13 29 6. Date of commencement Request CGTMSE to clarify the difference between 7. Was assignment satisfactorily completed (Y/N)
+7. Date of completion assignments needed to be showcased in Form F-3
+8. Was assignment satisfactorily completed and F-3A Copy of the certificate issued by client that project
+has been completed to its satisfaction needs to be
+enclosed
+

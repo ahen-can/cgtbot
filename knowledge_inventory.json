@@ -1,0 +1,5239 @@
+[
+    {
+        "title": "Home",
+        "url": "https://www.cgtmse.in/Home",
+        "hierarchy": [
+            "Home"
+        ],
+        "asset_type": "html",
+        "downloaded": false
+    },
+    {
+        "title": "About CGTMSE",
+        "url": "https://www.cgtmse.in/Home/VS/3",
+        "hierarchy": [
+            "About Us",
+            "About CGTMSE"
+        ],
+        "asset_type": "html",
+        "downloaded": false
+    },
+    {
+        "title": "Board of Trustees",
+        "url": "https://www.cgtmse.in/Home/VS/36",
+        "hierarchy": [
+            "About Us",
+            "Board of Trustees"
+        ],
+        "asset_type": "html",
+        "downloaded": false
+    },
+    {
+        "title": "Key Management Personnel",
+        "url": "https://www.cgtmse.in/Home/VS/37",
+        "hierarchy": [
+            "About Us",
+            "Key Management Personnel"
+        ],
+        "asset_type": "html",
+        "downloaded": false
+    },
+    {
+        "title": "Latest News",
+        "url": "https://www.cgtmse.in/LatestNews",
+        "hierarchy": [
+            "About Us",
+            "Latest News"
+        ],
+        "asset_type": "html",
+        "downloaded": false
+    },
+    {
+        "title": "New Member Registration",
+        "url": "https://www.cgtmse.in/Home/VS/91",
+        "hierarchy": [
+            "About Us",
+            "New Member Registration"
+        ],
+        "asset_type": "html",
+        "downloaded": false
+    },
+    {
+        "title": "Our Events",
+        "url": "https://www.cgtmse.in/OurEvents",
+        "hierarchy": [
+            "About Us",
+            "Our Events"
+        ],
+        "asset_type": "html",
+        "downloaded": false
+    },
+    {
+        "title": "Scheme document",
+        "url": "https://www.cgtmse.in/Home/VS/45",
+        "hierarchy": [
+            "Credit Guarantee Schemes",
+            "Credit Guarantee Schemes for Banks (CGS-I)",
+            "Scheme document"
+        ],
+        "asset_type": "html",
+        "downloaded": false
+    },
+    {
+        "title": "Fee Structure",
+        "url": "https://www.cgtmse.in/Home/VS/47",
+        "hierarchy": [
+            "Credit Guarantee Schemes",
+            "Credit Guarantee Schemes for Banks (CGS-I)",
+            "Fee Structure"
+        ],
+        "asset_type": "html",
+        "downloaded": false
+    },
+    {
+        "title": "FAQ",
+        "url": "https://www.cgtmse.in/Home/VS/93",
+        "hierarchy": [
+            "Credit Guarantee Schemes",
+            "Credit Guarantee Schemes for Banks (CGS-I)",
+            "FAQ"
+        ],
+        "asset_type": "html",
+        "downloaded": false
+    },
+    {
+        "title": "Member Lending Institutions - Eligibility, responsibility etc.",
+        "url": "https://www.cgtmse.in/Home/VS/94",
+        "hierarchy": [
+            "Credit Guarantee Schemes",
+            "Credit Guarantee Schemes for Banks (CGS-I)",
+            "FAQ",
+            "Member Lending Institutions - Eligibility, responsibility etc."
+        ],
+        "asset_type": "html",
+        "downloaded": false
+    },
+    {
+        "title": "Eligible Borrowers",
+        "url": "https://www.cgtmse.in/Home/VS/95",
+        "hierarchy": [
+            "Credit Guarantee Schemes",
+            "Credit Guarantee Schemes for Banks (CGS-I)",
+            "FAQ",
+            "Eligible Borrowers"
+        ],
+        "asset_type": "html",
+        "downloaded": false
+    },
+    {
+        "title": "Credit Facilities & Parameters",
+        "url": "https://www.cgtmse.in/Home/VS/96",
+        "hierarchy": [
+            "Credit Guarantee Schemes",
+            "Credit Guarantee Schemes for Banks (CGS-I)",
+            "FAQ",
+            "Credit Facilities & Parameters"
+        ],
+        "asset_type": "html",
+        "downloaded": false
+    },
+    {
+        "title": "Primary Security vis-a-vis Collateral security/personal guarantee vis-à-vis third party guarantee",
+        "url": "https://www.cgtmse.in/Home/VS/97",
+        "hierarchy": [
+            "Credit Guarantee Schemes",
+            "Credit Guarantee Schemes for Banks (CGS-I)",
+            "FAQ",
+            "Primary Security vis-a-vis Collateral security/personal guarantee vis-à-vis third party guarantee"
+        ],
+        "asset_type": "html",
+        "downloaded": false
+    },
+    {
+        "title": "Annual Guarantee Fee (AGF)",
+        "url": "https://www.cgtmse.in/Home/VS/98",
+        "hierarchy": [
+            "Credit Guarantee Schemes",
+            "Credit Guarantee Schemes for Banks (CGS-I)",
+            "FAQ",
+            "Annual Guarantee Fee (AGF)"
+        ],
+        "asset_type": "html",
+        "downloaded": false
+    },
+    {
+        "title": "Credit guarantee - extent of cover, invocation, claim etc.",
+        "url": "https://www.cgtmse.in/Home/VS/99",
+        "hierarchy": [
+            "Credit Guarantee Schemes",
+            "Credit Guarantee Schemes for Banks (CGS-I)",
+            "FAQ",
+            "Credit guarantee - extent of cover, invocation, claim etc."
+        ],
+        "asset_type": "html",
+        "downloaded": false
+    },
+    {
+        "title": "General",
+        "url": "https://www.cgtmse.in/Home/VS/101",
+        "hierarchy": [
+            "Credit Guarantee Schemes",
+            "Credit Guarantee Schemes for Banks (CGS-I)",
+            "FAQ",
+            "General"
+        ],
+        "asset_type": "html",
+        "downloaded": false
+    },
+    {
+        "title": "Legal Proceedings, OTS etc.",
+        "url": "https://www.cgtmse.in/Home/VS/100",
+        "hierarchy": [
+            "Credit Guarantee Schemes",
+            "Credit Guarantee Schemes for Banks (CGS-I)",
+            "FAQ",
+            "Legal Proceedings, OTS etc."
+        ],
+        "asset_type": "html",
+        "downloaded": false
+    },
+    {
+        "title": "Frequently Asked IT / System related Questions",
+        "url": "https://www.cgtmse.in/Home/VS/102",
+        "hierarchy": [
+            "Credit Guarantee Schemes",
+            "Credit Guarantee Schemes for Banks (CGS-I)",
+            "FAQ",
+            "Frequently Asked IT / System related Questions"
+        ],
+        "asset_type": "html",
+        "downloaded": false
+    },
+    {
+        "title": "List of MLI",
+        "url": "https://www.cgtmse.in/Home/VS/49",
+        "hierarchy": [
+            "Credit Guarantee Schemes",
+            "Credit Guarantee Schemes for Banks (CGS-I)",
+            "List of MLI"
+        ],
+        "asset_type": "html",
+        "downloaded": false
+    },
+    {
+        "title": "List of Documents for registration",
+        "url": "https://www.cgtmse.in/Home/VS/50",
+        "hierarchy": [
+            "Credit Guarantee Schemes",
+            "Credit Guarantee Schemes for Banks (CGS-I)",
+            "List of Documents for registration"
+        ],
+        "asset_type": "html",
+        "downloaded": false
+    },
+    {
+        "title": "Scheme document",
+        "url": "https://www.cgtmse.in/Home/VS/53",
+        "hierarchy": [
+            "Credit Guarantee Schemes",
+            "Credit Guarantee Scheme for NBFC (CGS-II)",
+            "Scheme document"
+        ],
+        "asset_type": "html",
+        "downloaded": false
+    },
+    {
+        "title": "FAQs",
+        "url": "https://www.cgtmse.in/Home/VS/55",
+        "hierarchy": [
+            "Credit Guarantee Schemes",
+            "Credit Guarantee Scheme for NBFC (CGS-II)",
+            "FAQs"
+        ],
+        "asset_type": "html",
+        "downloaded": false
+    },
+    {
+        "title": "List of Documents for registration",
+        "url": "https://www.cgtmse.in/Home/VS/56",
+        "hierarchy": [
+            "Credit Guarantee Schemes",
+            "Credit Guarantee Scheme for NBFC (CGS-II)",
+            "List of Documents for registration"
+        ],
+        "asset_type": "html",
+        "downloaded": false
+    },
+    {
+        "title": "List of MLI",
+        "url": "https://www.cgtmse.in/Home/VS/57",
+        "hierarchy": [
+            "Credit Guarantee Schemes",
+            "Credit Guarantee Scheme for NBFC (CGS-II)",
+            "List of MLI"
+        ],
+        "asset_type": "html",
+        "downloaded": false
+    },
+    {
+        "title": "Portal",
+        "url": "https://subdebt.cgtmse.in/SUBDEBT/jsp/Home.jsp",
+        "hierarchy": [
+            "Credit Guarantee Schemes",
+            "Portal"
+        ],
+        "asset_type": "html",
+        "downloaded": false
+    },
+    {
+        "title": "Scheme document",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1652454713003_CGSSD Revised Guideline dated 06 April 2022-2-10.pdf&path=Page",
+        "hierarchy": [
+            "Credit Guarantee Schemes",
+            "Scheme document"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "FAQS",
+        "url": "https://cgtmse.in/Home/VS/63",
+        "hierarchy": [
+            "Credit Guarantee Schemes",
+            "FAQS"
+        ],
+        "asset_type": "html",
+        "downloaded": false
+    },
+    {
+        "title": "About Scheme",
+        "url": "https://www.cgtmse.in/Home/VS/105",
+        "hierarchy": [
+            "Credit Guarantee Schemes",
+            "FAQS",
+            "About Scheme"
+        ],
+        "asset_type": "html",
+        "downloaded": false
+    },
+    {
+        "title": "Eligibility Responsibility etc.",
+        "url": "https://www.cgtmse.in/Home/VS/106",
+        "hierarchy": [
+            "Credit Guarantee Schemes",
+            "FAQS",
+            "Eligibility Responsibility etc."
+        ],
+        "asset_type": "html",
+        "downloaded": false
+    },
+    {
+        "title": "Guarantee Cover",
+        "url": "https://www.cgtmse.in/Home/VS/108",
+        "hierarchy": [
+            "Credit Guarantee Schemes",
+            "FAQS",
+            "Guarantee Cover"
+        ],
+        "asset_type": "html",
+        "downloaded": false
+    },
+    {
+        "title": "Guarantee Fee",
+        "url": "https://www.cgtmse.in/Home/VS/10114",
+        "hierarchy": [
+            "Credit Guarantee Schemes",
+            "FAQS",
+            "Guarantee Fee"
+        ],
+        "asset_type": "html",
+        "downloaded": false
+    },
+    {
+        "title": "NPA, Extent of Guarantee Cover, Claims",
+        "url": "https://www.cgtmse.in/Home/VS/10119",
+        "hierarchy": [
+            "Credit Guarantee Schemes",
+            "FAQS",
+            "NPA, Extent of Guarantee Cover, Claims"
+        ],
+        "asset_type": "html",
+        "downloaded": false
+    },
+    {
+        "title": "Recovery, OTS, Inspection",
+        "url": "https://www.cgtmse.in/Home/VS/10121",
+        "hierarchy": [
+            "Credit Guarantee Schemes",
+            "FAQS",
+            "Recovery, OTS, Inspection"
+        ],
+        "asset_type": "html",
+        "downloaded": false
+    },
+    {
+        "title": "General",
+        "url": "https://www.cgtmse.in/Home/VS/10120",
+        "hierarchy": [
+            "Credit Guarantee Schemes",
+            "FAQS",
+            "General"
+        ],
+        "asset_type": "html",
+        "downloaded": false
+    },
+    {
+        "title": "List of Documents for registration",
+        "url": "https://www.cgtmse.in/Home/VS/64",
+        "hierarchy": [
+            "Credit Guarantee Schemes",
+            "List of Documents for registration"
+        ],
+        "asset_type": "html",
+        "downloaded": false
+    },
+    {
+        "title": "List of MLI",
+        "url": "https://www.cgtmse.in/Home/VS/65",
+        "hierarchy": [
+            "Credit Guarantee Schemes",
+            "List of MLI"
+        ],
+        "asset_type": "html",
+        "downloaded": false
+    },
+    {
+        "title": "Portal",
+        "url": "https://www.cgtmse.in/Home/VS/67",
+        "hierarchy": [
+            "Credit Guarantee Schemes",
+            "PM SVANidihi",
+            "Portal"
+        ],
+        "asset_type": "html",
+        "downloaded": false
+    },
+    {
+        "title": "Scheme document",
+        "url": "https://www.cgtmse.in/Home/VS/68",
+        "hierarchy": [
+            "Credit Guarantee Schemes",
+            "PM SVANidihi",
+            "Scheme document"
+        ],
+        "asset_type": "html",
+        "downloaded": false
+    },
+    {
+        "title": "FAQs",
+        "url": "https://www.cgtmse.in/Home/VS/71",
+        "hierarchy": [
+            "Credit Guarantee Schemes",
+            "PM SVANidihi",
+            "FAQs"
+        ],
+        "asset_type": "html",
+        "downloaded": false
+    },
+    {
+        "title": "List of Documents for registration",
+        "url": "https://www.cgtmse.in/Home/VS/72",
+        "hierarchy": [
+            "Credit Guarantee Schemes",
+            "PM SVANidihi",
+            "List of Documents for registration"
+        ],
+        "asset_type": "html",
+        "downloaded": false
+    },
+    {
+        "title": "List of MLI",
+        "url": "https://www.cgtmse.in/Home/VS/73",
+        "hierarchy": [
+            "Credit Guarantee Schemes",
+            "PM SVANidihi",
+            "List of MLI"
+        ],
+        "asset_type": "html",
+        "downloaded": false
+    },
+    {
+        "title": "Scheme Document",
+        "url": "https://www.cgtmse.in/Home/VS/10151",
+        "hierarchy": [
+            "Credit Guarantee Schemes",
+            "PM Vishwakarma",
+            "Scheme Document"
+        ],
+        "asset_type": "html",
+        "downloaded": false
+    },
+    {
+        "title": "Portal",
+        "url": "https://www.cgtmse.in/Home/VS/10152",
+        "hierarchy": [
+            "Credit Guarantee Schemes",
+            "PM Vishwakarma",
+            "Portal"
+        ],
+        "asset_type": "html",
+        "downloaded": false
+    },
+    {
+        "title": "SCHEME DOCUMENT",
+        "url": "https://www.cgtmse.in/Home/VS/10118",
+        "hierarchy": [
+            "Credit Guarantee Schemes",
+            "Credit Guarantee Scheme for Co-Lending (CGSCL)",
+            "SCHEME DOCUMENT"
+        ],
+        "asset_type": "html",
+        "downloaded": false
+    },
+    {
+        "title": "Process for availment of loan under Credit Guarantee Scheme",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1754919522963_Availing Credit Guarantees through CGTMSE Your Path to Collateral-Free Loans.pdf&path=Page",
+        "hierarchy": [
+            "Credit Guarantee Schemes",
+            "Process for availment of loan under Credit Guarantee Scheme"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "Environment and Social Policy",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1673693521864_Environmental and Social Policy.pdf&path=Page",
+        "hierarchy": [
+            "Solar Rooftop CGS for MSMEs",
+            "Environment and Social Policy"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "Environmental and Social Commitment Plan",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1673693563608_Environmental and Social Commitment Plan.pdf&path=Page",
+        "hierarchy": [
+            "Solar Rooftop CGS for MSMEs",
+            "Environmental and Social Commitment Plan"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "Financial Reports",
+        "url": "https://www.cgtmse.in/Home/VS/17",
+        "hierarchy": [
+            "Financial Information",
+            "Financial Reports"
+        ],
+        "asset_type": "html",
+        "downloaded": false
+    },
+    {
+        "title": "Circulars",
+        "url": "https://www.cgtmse.in/Circulars",
+        "hierarchy": [
+            "Circulars",
+            "Circulars"
+        ],
+        "asset_type": "html",
+        "downloaded": false
+    },
+    {
+        "title": "AML & Sanction Policy",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1722941731455_AML Sanction Policy.pdf&path=Page",
+        "hierarchy": [
+            "Policies",
+            "AML & Sanction Policy"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "AML Training Policy",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1707484689707_AML Training Policy.pdf&path=Page",
+        "hierarchy": [
+            "Policies",
+            "AML Training Policy"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "Anti-Bribery & Anti-Corruption  Policy",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1707484760364_Anti-Bribery  Anti-Corruption Policy.pdf&path=Page",
+        "hierarchy": [
+            "Policies",
+            "Anti-Bribery & Anti-Corruption  Policy"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "Fraud Management Policy",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1707484884745_Fraud Management Policy.pdf&path=Page",
+        "hierarchy": [
+            "Policies",
+            "Fraud Management Policy"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "Procedure Document",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1722941755846_Procedure Document.pdf&path=Page",
+        "hierarchy": [
+            "Policies",
+            "Procedure Document"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "Privacy Policy",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1725894145578_CGTMSE_Privacy Policy for website.pdf&path=Page",
+        "hierarchy": [
+            "Policies",
+            "Privacy Policy"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "Contact Us",
+        "url": "https://www.cgtmse.in/Home/VS/8",
+        "hierarchy": [
+            "Contact Us"
+        ],
+        "asset_type": "html",
+        "downloaded": false
+    },
+    {
+        "title": "Blogs",
+        "url": "https://www.cgtmse.in/Blogs",
+        "hierarchy": [
+            "Blogs"
+        ],
+        "asset_type": "html",
+        "downloaded": false
+    },
+    {
+        "title": "Gallery",
+        "url": "https://www.cgtmse.in/galleryphotos",
+        "hierarchy": [
+            "Gallery"
+        ],
+        "asset_type": "html",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1742382157365_Circular No. 2502024-25 5cr to 10 cr.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "Reduced the guarantee fee to a minimum level of 0.37% pa",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1680282382939_Circular No. 221_Reduction in AGF.pdf&path=Circular",
+        "hierarchy": [
+            "Home"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1734171815262_Circular 241- enhancement in extent of coverage for women entrepreneurs%5B90%5D.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1770397812214_Circular 257 - CGS for Export credit merged.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "Credit Guarantee Schemes for Banks (CGS-I)",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1743176302611_CGTMSE - Scheme Document CGS I_updated as on Apr 1 2025.pdf&path=Page",
+        "hierarchy": [
+            "Home"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "Careers Credit Guarantee Scheme for NBFC (CGS-II)",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1744137228030_NBFC- CGS II Scheme Document.pdf&path=Page",
+        "hierarchy": [
+            "Home"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "PM SVANIDIHI",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1607434364745_Scheme Document - PM SVANidhi.pdf&path=Page",
+        "hierarchy": [
+            "Home"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "Credit Guarantee Scheme for Co-Lending (CGSCL)",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1659539206433_Scheme Document_merged.pdf&path=Page",
+        "hierarchy": [
+            "Home"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "Privacy Policy",
+        "url": "https://www.cgtmse.in/Default/ViewFile/1725894145578_CGTMSE_Privacy Policy for website.pdf?path=Page",
+        "hierarchy": [
+            "Home"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "HTML",
+        "url": "https://www.cgtmse.in/",
+        "hierarchy": [
+            "Home"
+        ],
+        "asset_type": "html",
+        "downloaded": false
+    },
+    {
+        "title": "Useful Links उपयोगी कड़ियां",
+        "url": "https://www.cgtmse.in/Home/VS/18",
+        "hierarchy": [
+            "Home"
+        ],
+        "asset_type": "html",
+        "downloaded": false
+    },
+    {
+        "title": "RTI सूचना का अधिकार",
+        "url": "https://www.cgtmse.in/Home/VS/27",
+        "hierarchy": [
+            "Home"
+        ],
+        "asset_type": "html",
+        "downloaded": false
+    },
+    {
+        "title": "Careers करियर",
+        "url": "https://www.cgtmse.in/Home/VS/42",
+        "hierarchy": [
+            "Home"
+        ],
+        "asset_type": "html",
+        "downloaded": false
+    },
+    {
+        "title": "Disclaimer अस्वीकरण",
+        "url": "https://www.cgtmse.in/Home/VS/19",
+        "hierarchy": [
+            "Home"
+        ],
+        "asset_type": "html",
+        "downloaded": false
+    },
+    {
+        "title": "Tenders निविदाएं",
+        "url": "https://www.cgtmse.in/Tenders",
+        "hierarchy": [
+            "Home"
+        ],
+        "asset_type": "html",
+        "downloaded": false
+    },
+    {
+        "title": "About Us हमारे बारे में",
+        "url": "https://www.cgtmse.in",
+        "hierarchy": [
+            "Home"
+        ],
+        "asset_type": "html",
+        "downloaded": false
+    },
+    {
+        "title": "HTML",
+        "url": "https://www.cgtmse.in/Sitemap",
+        "hierarchy": [
+            "Home"
+        ],
+        "asset_type": "html",
+        "downloaded": false
+    },
+    {
+        "title": "Mizoram Credit Guarantee Scheme मिजोरम ऋण गारंटी योजना",
+        "url": "https://www.cgtmse.in/LatestNews/Details/54",
+        "hierarchy": [
+            "About Us",
+            "Latest News"
+        ],
+        "asset_type": "html",
+        "downloaded": false
+    },
+    {
+        "title": "Gujarat Credit Guarantee Scheme गुजरात क्रेडिट गारंटी योजना",
+        "url": "https://www.cgtmse.in/LatestNews/Details/53",
+        "hierarchy": [
+            "About Us",
+            "Latest News"
+        ],
+        "asset_type": "html",
+        "downloaded": false
+    },
+    {
+        "title": "Enhancement in extent of guarantee coverage in respect of Women-led Enterprises from 85% to 90% महिलाओं के नेतृत्व वाले उद्यमों के संबंध में गारंटी कवरेज की सीमा ८५% से बढ़ाकर ९०% की गई",
+        "url": "https://www.cgtmse.in/LatestNews/Details/52",
+        "hierarchy": [
+            "About Us",
+            "Latest News"
+        ],
+        "asset_type": "html",
+        "downloaded": false
+    },
+    {
+        "title": "Special Provision for Informal Micro Enterprise(IME) अनौपचारिक सूक्ष्म उद्यम के लिए विशेष प्रावधान (आईएमई)",
+        "url": "https://www.cgtmse.in/LatestNews/Details/51",
+        "hierarchy": [
+            "About Us",
+            "Latest News"
+        ],
+        "asset_type": "html",
+        "downloaded": false
+    },
+    {
+        "title": "Option for claim settlement in single instalment now made available एक ही किस्त में दावा निपटान का विकल्प उपलब्ध कराया गया है",
+        "url": "https://www.cgtmse.in/LatestNews/Details/47",
+        "hierarchy": [
+            "About Us",
+            "Latest News"
+        ],
+        "asset_type": "html",
+        "downloaded": false
+    },
+    {
+        "title": "Download Undertaking",
+        "url": "http://www.cgtmse.in/files/Undertaking.pdf",
+        "hierarchy": [
+            "About Us",
+            "New Member Registration"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "Download Adobe Acrobat Reader",
+        "url": "https://www.cgtmse.in/files/adberdr60_enu.exe",
+        "hierarchy": [
+            "About Us",
+            "New Member Registration"
+        ],
+        "asset_type": "html",
+        "downloaded": false
+    },
+    {
+        "title": "Ceiling for Guarantee coverage raised from 500 lakh to 10 crore गारंटी कवरेज की सीमा ५०० लाख से बढ़ाकर १० करोड़ की गई",
+        "url": "https://www.cgtmse.in/OurEvents/Details/17",
+        "hierarchy": [
+            "About Us",
+            "Our Events"
+        ],
+        "asset_type": "html",
+        "downloaded": false
+    },
+    {
+        "title": "Annual Guarantee Fee structure revised and fee reduced for Guarantees above ₹1 Crore वार्षिक गारंटी शुल्क संरचना संशोधित की गई और ₹१ करोड़ से अधिक की गारंटी के लिए शुल्क घटाया गया\\",
+        "url": "https://www.cgtmse.in/OurEvents/Details/16",
+        "hierarchy": [
+            "About Us",
+            "Our Events"
+        ],
+        "asset_type": "html",
+        "downloaded": false
+    },
+    {
+        "title": "Undertaking",
+        "url": "https://www.cgtmse.in/DocumentRepository/ckfinder/files/Undertaking27072023.pdf",
+        "hierarchy": [
+            "Credit Guarantee Schemes",
+            "Credit Guarantee Schemes for Banks (CGS-I)",
+            "List of Documents for registration"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "Application Form - CGS II - NBFC",
+        "url": "https://www.cgtmse.in/DocumentRepository/ckfinder/files/Application Form - CGS II - NBFC.xlsx",
+        "hierarchy": [
+            "Credit Guarantee Schemes",
+            "Credit Guarantee Scheme for NBFC (CGS-II)",
+            "List of Documents for registration"
+        ],
+        "asset_type": "xlsx",
+        "downloaded": false
+    },
+    {
+        "title": "Compliance Document  - CGS II - NBFC",
+        "url": "https://www.cgtmse.in/DocumentRepository/ckfinder/files/Compliance Document  - CGS II - NBFC.docx",
+        "hierarchy": [
+            "Credit Guarantee Schemes",
+            "Credit Guarantee Scheme for NBFC (CGS-II)",
+            "List of Documents for registration"
+        ],
+        "asset_type": "docx",
+        "downloaded": false
+    },
+    {
+        "title": "Forwarding Letter - CGS II - NBFC",
+        "url": "https://www.cgtmse.in/DocumentRepository/ckfinder/files/Forwarding Letter - CGS II - NBFC.docx",
+        "hierarchy": [
+            "Credit Guarantee Schemes",
+            "Credit Guarantee Scheme for NBFC (CGS-II)",
+            "List of Documents for registration"
+        ],
+        "asset_type": "docx",
+        "downloaded": false
+    },
+    {
+        "title": "Undertaking Format - CGS II - NBFC",
+        "url": "https://www.cgtmse.in/DocumentRepository/ckfinder/files/Undertaking Format - CGS II - NBFC.docx",
+        "hierarchy": [
+            "Credit Guarantee Schemes",
+            "Credit Guarantee Scheme for NBFC (CGS-II)",
+            "List of Documents for registration"
+        ],
+        "asset_type": "docx",
+        "downloaded": false
+    },
+    {
+        "title": "SCHEME DOCUMENT",
+        "url": "https://www.cgtmse.in/SUBDEBT/Download/SCHEME DOCUMENT.pdf",
+        "hierarchy": [
+            "Credit Guarantee Schemes",
+            "Portal"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "CGSSD - Undertaking - MLIs",
+        "url": "https://www.cgtmse.in/SUBDEBT/Download/Undertaking_Sub-debt_Scheme.docx",
+        "hierarchy": [
+            "Credit Guarantee Schemes",
+            "Portal"
+        ],
+        "asset_type": "docx",
+        "downloaded": false
+    },
+    {
+        "title": "Login",
+        "url": "https://www.cgtmse.in/SUBDEBT/jsp/Login.jsp",
+        "hierarchy": [
+            "Credit Guarantee Schemes",
+            "Portal"
+        ],
+        "asset_type": "html",
+        "downloaded": false
+    },
+    {
+        "title": "Privacy Policy    |    Terms And Conditions    |    Disclaimer",
+        "url": "https://www.cgtmse.in/disclaimer.html",
+        "hierarchy": [
+            "Credit Guarantee Schemes",
+            "Portal"
+        ],
+        "asset_type": "html",
+        "downloaded": false
+    },
+    {
+        "title": "Bank Mandate Form - Subordinate Debt Scheme",
+        "url": "https://www.cgtmse.in/DocumentRepository/ckfinder/files/Bank Mandate Form - Subordinate Debt Scheme.doc",
+        "hierarchy": [
+            "Credit Guarantee Schemes",
+            "List of Documents for registration"
+        ],
+        "asset_type": "doc",
+        "downloaded": false
+    },
+    {
+        "title": "CGTMSE Circular No.170 - Subordinate Debt Scheme",
+        "url": "https://www.cgtmse.in/DocumentRepository/ckfinder/files/CGTMSE Circular No_170 - Subordinate Debt Scheme.pdf",
+        "hierarchy": [
+            "Credit Guarantee Schemes",
+            "List of Documents for registration"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "MLI Registration Document - Subordinate Debt Scheme",
+        "url": "https://www.cgtmse.in/DocumentRepository/ckfinder/files/MLI Registration Document - Subordinate Debt Scheme.docx",
+        "hierarchy": [
+            "Credit Guarantee Schemes",
+            "List of Documents for registration"
+        ],
+        "asset_type": "docx",
+        "downloaded": false
+    },
+    {
+        "title": "Undertaking - Subordinate Debt Scheme",
+        "url": "https://www.cgtmse.in/DocumentRepository/ckfinder/files/Undertaking - Subordinate Debt Scheme.docx",
+        "hierarchy": [
+            "Credit Guarantee Schemes",
+            "List of Documents for registration"
+        ],
+        "asset_type": "docx",
+        "downloaded": false
+    },
+    {
+        "title": "Undertaking Format  - PM SVANidhi",
+        "url": "https://www.cgtmse.in/DocumentRepository/ckfinder/files/Undertaking Format  - PM SVANidhi.pdf",
+        "hierarchy": [
+            "Credit Guarantee Schemes",
+            "PM SVANidihi",
+            "List of Documents for registration"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/CGTMSE-AR-2024-25-english.pdf?path=AnnualReport",
+        "hierarchy": [
+            "Financial Information",
+            "Financial Reports"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/Annual Report CGTMSE_curved.pdf?path=AnnualReport",
+        "hierarchy": [
+            "Financial Information",
+            "Financial Reports"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/DocumentRepository/ckfinder/files/CGTMSE AR 2023- English.pdf",
+        "hierarchy": [
+            "Financial Information",
+            "Financial Reports"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/DocumentRepository/ckfinder/files/Annual_Report_2021-22_English.pdf",
+        "hierarchy": [
+            "Financial Information",
+            "Financial Reports"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/DocumentRepository/ckfinder/files/CGTMSE English AR FY 2021 Final.pdf",
+        "hierarchy": [
+            "Financial Information",
+            "Financial Reports"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/Annual Report 2020_English.pdf?path=AnnualReport",
+        "hierarchy": [
+            "Financial Information",
+            "Financial Reports"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/Annual Report 2018-19_English.pdf?path=AnnualReport",
+        "hierarchy": [
+            "Financial Information",
+            "Financial Reports"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/Annual Report 2017-18_English.pdf?path=AnnualReport",
+        "hierarchy": [
+            "Financial Information",
+            "Financial Reports"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/Annual Report 2016-17_English.pdf?path=AnnualReport",
+        "hierarchy": [
+            "Financial Information",
+            "Financial Reports"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/Annual Report 2015-2016.pdf?path=AnnualReport",
+        "hierarchy": [
+            "Financial Information",
+            "Financial Reports"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/Annual Report 2014-2015.pdf?path=AnnualReport",
+        "hierarchy": [
+            "Financial Information",
+            "Financial Reports"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/Annual Report 2013-2014.pdf?path=AnnualReport",
+        "hierarchy": [
+            "Financial Information",
+            "Financial Reports"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/DocumentRepository/ckfinder/files/Annual_Report_FY_2012-13_English_1.pdf",
+        "hierarchy": [
+            "Financial Information",
+            "Financial Reports"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/Annual Report 2011-2012.pdf?path=AnnualReport",
+        "hierarchy": [
+            "Financial Information",
+            "Financial Reports"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/Annual Report 2010-2011.pdf?path=AnnualReport",
+        "hierarchy": [
+            "Financial Information",
+            "Financial Reports"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/Annual report 2009-2010.pdf?path=AnnualReport",
+        "hierarchy": [
+            "Financial Information",
+            "Financial Reports"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/annual report 2008-2009.pdf?path=AnnualReport",
+        "hierarchy": [
+            "Financial Information",
+            "Financial Reports"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/annual report 2007-2008.pdf?path=AnnualReport",
+        "hierarchy": [
+            "Financial Information",
+            "Financial Reports"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/annual report 2006-2007.pdf?path=AnnualReport",
+        "hierarchy": [
+            "Financial Information",
+            "Financial Reports"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/annual report 2005-2006.pdf?path=AnnualReport",
+        "hierarchy": [
+            "Financial Information",
+            "Financial Reports"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/annual report 2004-2005.pdf?path=AnnualReport",
+        "hierarchy": [
+            "Financial Information",
+            "Financial Reports"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/annual report 2003-2004.pdf?path=AnnualReport",
+        "hierarchy": [
+            "Financial Information",
+            "Financial Reports"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/annual report 2002-2003.pdf?path=AnnualReport",
+        "hierarchy": [
+            "Financial Information",
+            "Financial Reports"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/annual report 2001-2002.pdf?path=AnnualReport",
+        "hierarchy": [
+            "Financial Information",
+            "Financial Reports"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/annual report 2000-2001.pdf?path=AnnualReport",
+        "hierarchy": [
+            "Financial Information",
+            "Financial Reports"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "HTML",
+        "url": "https://www.cgtmse.in/Ebook/Ebook2/index.html",
+        "hierarchy": [
+            "Financial Information",
+            "Financial Reports"
+        ],
+        "asset_type": "html",
+        "downloaded": false
+    },
+    {
+        "title": "HTML",
+        "url": "https://www.cgtmse.in/FY22/index.html",
+        "hierarchy": [
+            "Financial Information",
+            "Financial Reports"
+        ],
+        "asset_type": "html",
+        "downloaded": false
+    },
+    {
+        "title": "HTML",
+        "url": "https://www.cgtmse.in/ebook/ebook.html",
+        "hierarchy": [
+            "Financial Information",
+            "Financial Reports"
+        ],
+        "asset_type": "html",
+        "downloaded": false
+    },
+    {
+        "title": "HTML",
+        "url": "https://www.cgtmse.in/Blogs/VS/8",
+        "hierarchy": [
+            "Blogs"
+        ],
+        "asset_type": "html",
+        "downloaded": false
+    },
+    {
+        "title": "HTML",
+        "url": "https://www.cgtmse.in/Blogs/VS/6",
+        "hierarchy": [
+            "Blogs"
+        ],
+        "asset_type": "html",
+        "downloaded": false
+    },
+    {
+        "title": "HTML",
+        "url": "https://www.cgtmse.in/Blogs/VS/4",
+        "hierarchy": [
+            "Blogs"
+        ],
+        "asset_type": "html",
+        "downloaded": false
+    },
+    {
+        "title": "HTML",
+        "url": "https://www.cgtmse.in/Blogs/VS/5",
+        "hierarchy": [
+            "Blogs"
+        ],
+        "asset_type": "html",
+        "downloaded": false
+    },
+    {
+        "title": "HTML",
+        "url": "https://www.cgtmse.in/Blogs/VS/1",
+        "hierarchy": [
+            "Blogs"
+        ],
+        "asset_type": "html",
+        "downloaded": false
+    },
+    {
+        "title": "HTML",
+        "url": "https://www.cgtmse.in/GalleryPhotos/GalleryAlbum/2",
+        "hierarchy": [
+            "Gallery"
+        ],
+        "asset_type": "html",
+        "downloaded": false
+    },
+    {
+        "title": "FORMAT OF RTI APPLICATION FORM.pdf",
+        "url": "https://www.cgtmse.in/DocumentRepository/ckfinder/files/FORMAT OF RTI APPLICATION FORM.pdf",
+        "hierarchy": [
+            "Home"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "RTI - ACT 2005-English.pdf",
+        "url": "https://www.cgtmse.in/DocumentRepository/ckfinder/files/RTI - ACT 2005-English.pdf",
+        "hierarchy": [
+            "Home"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "For_Notification_Updation_on_RTI_Guidelines.pdf",
+        "url": "https://www.cgtmse.in/files/For_Notification_Updation_on_RTI_Guidelines.pdf",
+        "hierarchy": [
+            "Home"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "User Manual for RTI Application and Awareness.pdf",
+        "url": "https://www.cgtmse.in/DocumentRepository/ckfinder/files/User Manual for RTI Application and Awareness.pdf",
+        "hierarchy": [
+            "Home"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "Information_abt_CGTMSE_under_Section_4.docx",
+        "url": "https://www.cgtmse.in/files/Information_abt_CGTMSE_under_Section_4.docx",
+        "hierarchy": [
+            "Home"
+        ],
+        "asset_type": "docx",
+        "downloaded": false
+    },
+    {
+        "title": "Advertisement",
+        "url": "https://www.cgtmse.in/DocumentRepository/ckfinder/files/CGTMSE Detailed Advt_Website(2).pdf",
+        "hierarchy": [
+            "Home"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "Application Form",
+        "url": "https://www.cgtmse.in/DocumentRepository/ckfinder/files/Application-Form(1).pdf",
+        "hierarchy": [
+            "Home"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "Advertisement",
+        "url": "https://www.cgtmse.in/DocumentRepository/ckfinder/files/Advertisement(1).pdf",
+        "hierarchy": [
+            "Home"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "Application Form",
+        "url": "https://www.cgtmse.in/DocumentRepository/ckfinder/files/Application-Form.pdf",
+        "hierarchy": [
+            "Home"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "Request for Proposal for Selection of Service Provider for Oracle Cloud Infrastructure Services and Managed Services Request for Proposal for Selection of Service Provider for Oracle Cloud Infrastructure Services and Managed Services",
+        "url": "https://www.cgtmse.in/Tenders/TenderDetails/69",
+        "hierarchy": [
+            "Tenders"
+        ],
+        "asset_type": "html",
+        "downloaded": false
+    },
+    {
+        "title": "Appointment of Strategic Consultant for formulation of Corporate Strategy Appointment of Strategic Consultant for formulation of Corporate Strategy",
+        "url": "https://www.cgtmse.in/Tenders/TenderDetails/68",
+        "hierarchy": [
+            "Tenders"
+        ],
+        "asset_type": "html",
+        "downloaded": false
+    },
+    {
+        "title": "Selection of HR Agency for providing Off-roll Manpower Selection of HR Agency for providing Off-roll Manpower",
+        "url": "https://www.cgtmse.in/Tenders/TenderDetails/67",
+        "hierarchy": [
+            "Tenders"
+        ],
+        "asset_type": "html",
+        "downloaded": false
+    },
+    {
+        "title": "Request for Proposal (RFP) for Acquiring Office Premises in  G- Block, Bandra Kurla Complex, Mumbai Request for Proposal (RFP) for Acquiring Office Premises in  G- Block, Bandra Kurla Complex, Mumbai",
+        "url": "https://www.cgtmse.in/Tenders/TenderDetails/66",
+        "hierarchy": [
+            "Tenders"
+        ],
+        "asset_type": "html",
+        "downloaded": false
+    },
+    {
+        "title": "PREMISES REQUIRED ON LEAVE & LICENCE BASIS AT BKC, MUMBAI PREMISES REQUIRED ON LEAVE & LICENCE BASIS AT BKC, MUMBAI",
+        "url": "https://www.cgtmse.in/Tenders/TenderDetails/65",
+        "hierarchy": [
+            "Tenders"
+        ],
+        "asset_type": "html",
+        "downloaded": false
+    },
+    {
+        "title": "Request for Empanelment [RfE] of Rating Agencies / Consulting Firms for computation of guarantee fee using Risk based Pricing Framework developed internally under CGS II Scheme Request for Empanelment [RfE] of Rating Agencies / Consulting Firms for computation of guarantee fee using Risk based Pricing Framework developed internally under CGS II Scheme",
+        "url": "https://www.cgtmse.in/Tenders/TenderDetails/64",
+        "hierarchy": [
+            "Tenders"
+        ],
+        "asset_type": "html",
+        "downloaded": false
+    },
+    {
+        "title": "International Competitive Bidding (ICB):  Tender for Consulting Services: “Implementation Consultant (IC)” International Competitive Bidding (ICB):  Tender for Consulting Services: “Implementation Consultant (IC)”",
+        "url": "https://www.cgtmse.in/Tenders/TenderDetails/63",
+        "hierarchy": [
+            "Tenders"
+        ],
+        "asset_type": "html",
+        "downloaded": false
+    },
+    {
+        "title": "Pre-bid queries- Clarification Pre-bid queries- Clarification",
+        "url": "https://www.cgtmse.in/Tenders/TenderDetails/62",
+        "hierarchy": [
+            "Tenders"
+        ],
+        "asset_type": "html",
+        "downloaded": false
+    },
+    {
+        "title": "Request for Proposal (RfP) for Selection of HR Agency for providing Off-roll Manpower on contract basis Request for Proposal (RfP) for Selection of HR Agency for providing Off-roll Manpower on contract basis",
+        "url": "https://www.cgtmse.in/Tenders/TenderDetails/61",
+        "hierarchy": [
+            "Tenders"
+        ],
+        "asset_type": "html",
+        "downloaded": false
+    },
+    {
+        "title": "Bid Submission Date Extension (2) - Request for Proposal (RFP) for Engagement of Consultant for providing consultancy services for Credit Guarantee Scheme -II - NBFCs Bid Submission Date Extension (2) - Request for Proposal (RFP) for Engagement of Consultant for providing consultancy services for Credit Guarantee Scheme -II - NBFCs",
+        "url": "https://www.cgtmse.in/Tenders/TenderDetails/58",
+        "hierarchy": [
+            "Tenders"
+        ],
+        "asset_type": "html",
+        "downloaded": false
+    },
+    {
+        "title": "Mizoram Credit Guarantee Scheme",
+        "url": "https://cgtmse.in/Default/ViewFile/?id=Mizoram Circular final.pdf&path=Circular",
+        "hierarchy": [
+            "About Us",
+            "Latest News"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "Gujarat Credit Guarantee Scheme",
+        "url": "https://cgtmse.in/Default/ViewFile/?id=Gujarat circular_final.pdf&path=Circular",
+        "hierarchy": [
+            "About Us",
+            "Latest News"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "Enhancement in extent of guarantee coverage in respect of Women-led Enterprises from 85% to 90%",
+        "url": "https://cgtmse.in/Default/ViewFile/?id=Circular 241- enhancement in extent of coverage for women entrepreneurs[90].pdf&path=Circular",
+        "hierarchy": [
+            "About Us",
+            "Latest News"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "Special Provision for Informal Micro Enterprise(IME)",
+        "url": "https://cgtmse.in/Default/ViewFile/?id=Circular_no_240 _Clarification_on_IME.pdf&path=Circular",
+        "hierarchy": [
+            "About Us",
+            "Latest News"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "Option for claim settlement in single instalment now made available",
+        "url": "https://cgtmse.in/Default/ViewFile/?id=1680282460228_Circular no. 222 - Increase in the threshold for Waiver of Legal Action_REVISED.pdf&path=Circular",
+        "hierarchy": [
+            "About Us",
+            "Latest News"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "Ceiling for Guarantee coverage raised from 500 lakh to 10 crore",
+        "url": "https://cgtmse.in/Default/ViewFile/?id=Circular No. 2502024-25 5cr to 10 cr.pdf&path=Circular",
+        "hierarchy": [
+            "About Us",
+            "Our Events"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "Ceiling for Guarantee coverage raised from 500 lakh to 10 crore",
+        "url": "https://cgtmse.in/Default/ViewFile/?id=Circular No.2512024-25 reduction in AGF.pdf&path=Circular",
+        "hierarchy": [
+            "About Us",
+            "Our Events"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "Request for Proposal for Selection of Service Provider for Oracle Cloud Infrastructure Services and Managed Services",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1781528488233_CGTMSE_GeM_RFP_05June2026.pdf&path=TenderDocument",
+        "hierarchy": [
+            "Home"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "GeM Bidding Document",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1781528500082_GeM-Bidding-9468833.pdf&path=TenderDocument",
+        "hierarchy": [
+            "Home"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "Form 4 - Commercial Bid - OCI Cloud",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1781529630091_Form 4 - Commercial Bid - OCI Cloud.xlsx&path=TenderDocument",
+        "hierarchy": [
+            "Home"
+        ],
+        "asset_type": "xlsx",
+        "downloaded": false
+    },
+    {
+        "title": "Appointment of Strategic Consultant for formulation of Corporate Strategy",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1780941752988_CGTMSE_GeM_Strategic_Consultant.pdf&path=TenderDocument",
+        "hierarchy": [
+            "Home"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "GeM Bid Document - Appointment of Strategic Consultant for formulation of Corporate Strategy",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1780941776973_GeM-Bidding-9438822.pdf&path=TenderDocument",
+        "hierarchy": [
+            "Home"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "Pre Bid Clarifications",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1782237113519_Pre-bid clarification.pdf&path=Corregendum",
+        "hierarchy": [
+            "Home"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "Bid Submission Extension",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1782237001198_bid submission extension notification letter.pdf&path=Corregendum",
+        "hierarchy": [
+            "Home"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "Selection of HR Agency for providing Off-roll Manpower",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1764244457992_Final RfP-Off Roll 2025-26HR231 Manpower.pdf&path=TenderDocument",
+        "hierarchy": [
+            "Home"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "Request for Proposal (RFP) for Acquiring Office Premises in  G- Block, Bandra Kurla Complex, Mumbai",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1762249109507_Final RFP Premises -BKC-Mumbai V1 03Nov25 - MOff.pdf&path=TenderDocument",
+        "hierarchy": [
+            "Home"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "PREMISES REQUIRED ON LEAVE & LICENCE BASIS AT BKC, MUMBAI",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1755459834078_CGTMSE RFP-BKC-Mumbai Premises Published.pdf&path=TenderDocument",
+        "hierarchy": [
+            "Home"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "Request for Empanelment [RfE] of Rating Agencies / Consulting Firms for computation of guarantee fee using Risk based Pricing Framework developed internally under CGS II Scheme",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1719465388669_01CGTMSE2024-25 dated June 27%2C 2024.pdf&path=TenderDocument",
+        "hierarchy": [
+            "Home"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "Pre- Proposal Queries- Clarifications",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1720464435608_Pre- Proposal queries- Clarifications.pdf&path=TenderDocument",
+        "hierarchy": [
+            "Home"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "Corrigendum - Changes proposed in RfE Document",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1720464291836_Corrigendum.pdf&path=Corregendum",
+        "hierarchy": [
+            "Home"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "Tender Details",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1680780444031_CGTSME_CGF SRT_IC_PQ Publication_GTAI (1).doc&path=TenderDocument",
+        "hierarchy": [
+            "Home"
+        ],
+        "asset_type": "doc",
+        "downloaded": false
+    },
+    {
+        "title": "Prequalification for Consulting Services",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1679381348976_509490_CGTSME_CGF SRT_IC_PQ.pdf&path=TenderDocument",
+        "hierarchy": [
+            "Home"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "PQ Clarification",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1680711624116_509490_CGTSME_CGF SRT_IC_PQ_Clarifications_%231.pdf&path=TenderDocument",
+        "hierarchy": [
+            "Home"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "Pre-bid queries- Clarification",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1669918212657_Pre-bid clarification.pdf&path=TenderDocument",
+        "hierarchy": [
+            "Home"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "Request for Proposal (RfP) for Selection of HR Agency for providing Off-roll Manpower on contract basis",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1668787773754_Selection of HR agency for providing off-roll manpower CGTMSE.pdf&path=TenderDocument",
+        "hierarchy": [
+            "Home"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "Request for Proposal for Engagement of Consultant for providing consultancy services for Credit Guarantee Scheme -II - NBFCs",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1635355143611_RFP for Consultant  NBFC.pdf&path=TenderDocument",
+        "hierarchy": [
+            "Home"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "Clarifications - Queries for Request for Proposal (RFP) for Engagement of Consultant for providing  consultancy services for Credit Guarantee  Scheme -II - NBFCs",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1637065271779_Clarification_Pre-Bid Queries NBFC Consultant.pdf&path=TenderDocument",
+        "hierarchy": [
+            "Home"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "Bid Submission Date Extension - Request for Proposal (RFP) for Engagement of Consultant for providing  consultancy services for Credit Guarantee  Scheme -II - NBFCs",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1637065349023_Bid Submission Date Extension Nov 24_2021.pdf&path=TenderDocument",
+        "hierarchy": [
+            "Home"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "Bid Submission Date Extension (2) - Request for Proposal (RFP) for Engagement of Consultant for providing consultancy services for Credit Guarantee Scheme -II - NBFCs",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1637767195768_Bid Submission Extension Dec 01_2021.pdf&path=TenderDocument",
+        "hierarchy": [
+            "Home"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1781548514939_TReDS Cicular 262.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1781539186666_Circular 261.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1782398570934_%E0%A4%B9%E0%A4%BF%E0%A4%A8%E0%A5%8D%E0%A4%A6%E0%A5%80 Addendum to MCC Circular- Modification in claim settlement.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1774432973114_Delhi Circular no 260.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1773867244327_Circular 259.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1770817413794_Untitled_20260211_110829.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1772467706992_Circular 258 - TPG definition.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1772467742052_Circular 257 - CGS for Export credit.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1767195870980_Circular.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1769602074706_256.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1767027921148_Credit Card Operational guidelines - 16.9.25(Annexure -III).pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1767027845598_Loan Operational Guidelines - 16.09.2025(Annexure -II).pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1767027747558_PM SVANidhi Scheme Guidelines - 16.9.25(Annexure -I).pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1767025722664_Untitled_20251229_033939.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1769602351038_255.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1752490032855_Circular No.254.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1744137883706_Circular No. 253.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1743589132849_Reduction in AGF CGS III FINAL.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1742382368090_Circular No.2512024-25 reduction in AGF.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1747745049498_250 Circular No. 2024-25 5cr to 10 cr.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1741363456012_cgscl circular 249 upload final.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1741369687793_Circular for modification in CGS I_final.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1741369591548_Circular for eligibility criteria.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1747745171550_Circular for eligibility criteria.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1741369414503_Trangender-1_246.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1747745390505_Circular for transgender final.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1741359008951_Mizoram Circular final.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1747745452907_Mizoram Circular final.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1741358954826_Gujarat circular_final.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1741354004731_Circular No - 243.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1747745520737_NBFC Circular No. 243.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1741353836549_Circular No.242.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1747745549827_NBFC Circular No.242.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1722624680823_Circular_no_240 _Clarification_on_IME.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1733935126975_Circular No. 240 - IME Circular Clarification.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1709831939678_Odisha circular Sd.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1733935106053_Circular No. 239 - OCGS circular.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1707931699317_circular no 238.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1733935074866_Circular No. 238 2023-24_IME V2.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1705602187870_Circular 237 - Sd.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1733935042510_Circular No. 237_GCGS.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1704191499006_Circular- CGSCL Fee Structure.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1733935011521_Circular No. 236 - CGSCL Fee Structure.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1702995318896_CGSCL 235 CIRCULAR.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1702996260089_NBFC Circular No. 234.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1702650879612_Circular 233.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1702650828562_Circular 232.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1702650733024_Circular 231.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1733934971517_Circular No. 231 2023-24.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1778082818332_PMVishwakarma Circular.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1733934927248_Circular No. 230.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1693235486130_Circular no. 229 - UAM Mandatory.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1733934854576_Circular no. 229 - UAM Mandatory.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1687436660393_FINAL CIRCULAR_228.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1700828476552_228.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1686328603047_Circular No.227 2023-24.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1693851188855_%E0%A4%B9%E0%A4%BF%E0%A4%A8%E0%A5%8D%E0%A4%A6%E0%A5%80 Circular No.227 2023-24.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1684578860932_NBFC Circular No 226.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1693851810932_NBFC Circular No 226 (005).pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1715764860533_Circular No.225 2023-24_rev.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1733934781434_Circular No. 225 2023-24.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1681258073736_Circular No. 224.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1700828312989_%E0%A4%B9%E0%A4%BF%E0%A4%A8%E0%A5%8D%E0%A4%A6%E0%A5%80 Circular No.224 2023-24 (1).pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1680774258496_Circular No. 223_Fee revision under Co-lending_REV.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1693851718374_Circular No. 223_Fee revision under Co-lending.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1680282460228_Circular no. 222 - Increase in the threshold for Waiver of Legal Action_REVISED.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1693851704839_Circular no. 222 - Increase in the threshold for Waiver of Legal Action_REVISED.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1680774271189_Circular No. 221_Reduction in AGF_REV.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1693851685881_Circular No. 221_Reduction in AGF.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1680774247788_Circular No. 220_Increase in ceiling of Coverage_REV.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1693851667137_Circular No. 220_Increase in ceiling of Coverage (1).pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1680097385416_Revised Circular_219.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1700828128704_%E0%A4%B9%E0%A4%BF%E0%A4%A8%E0%A5%8D%E0%A4%A6%E0%A5%80 Cicular No. 219.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1675275782886_Circular no. 218 - Outstanding Clarification (003).pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1700828301432_%E0%A4%B9%E0%A4%BF%E0%A4%A8%E0%A5%8D%E0%A4%A6%E0%A5%80 Circular no. 218 - Outstanding Clarification (1).pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1673044027617_Circular no. 217 - Agniveer.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1700828282338_%E0%A4%B9%E0%A4%BF%E0%A4%A8%E0%A5%8D%E0%A4%A6%E0%A5%80 Circular no. 217 - Agniveer (1).pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1672942302309_216 - Retail Clarification.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1700828263490_%E0%A4%B9%E0%A4%BF%E0%A4%A8%E0%A5%8D%E0%A4%A6%E0%A5%80 Circular no. 216 - Clarification - Retail.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1672682587238_Circular No.215_Increase in threshold for Waiver of Legal Action upto 5lakh.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1700828246842_%E0%A4%B9%E0%A4%BF%E0%A4%A8%E0%A5%8D%E0%A4%A6%E0%A5%80 Circular no. 215 - Increase in the threshold for Waiver of Legal Action .pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1672682515580_Circular No.214_Extending Special Benefits to PwD.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1700828230179_%E0%A4%B9%E0%A4%BF%E0%A4%A8%E0%A5%8D%E0%A4%A6%E0%A5%80 Circular no. 214 - Extending Special Benefits - PwD.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1672682612735_Circular No.213_Extending Special Benefits to UT of JK Ladakh.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1672424179117_Manipur Credit Guarantee Scheme (MCGS).pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1669995990077_CGTMSE 3.0_Circular211_MFI.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1693851585673_Circular no. 211 - Inclusion of MFI as MLIs.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1669837144154_Circular 210_Retail.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1693851405703_Circular no. 210 - Aligning Trading with other.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1669837029955_Circular209_Extent of Guarantee.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1693851386520_Circular no. 209 - Extent of coverage.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1669987715098_Circular 208_Fee.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1693851371486_Circular no. 208 - Modification in Fee Structure.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1669633895096_Circular 207_Capturing Financial Data.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1693851350233_Circular no. 207 - Capturing Financial Data.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1666115840408_Circular no. 206 - URN Mandatory.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1693851335602_Circular no. 206 - URN Mandatory.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1665508184793_Circular-205_Benefits to Agniveer.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1693851314603_Circular no. 205 - Benefits to Agniveer.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=Circular_no.204-CGS _PMS-Revision_in_NPA_timeline.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1693851285736_Circular no. 204 - CGS PMS- Revision in NPA timeline.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1660155355971_203_Important Instruction for online payment of Guarantee fees GFAGF and recovery amount.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1693851240018_Circular no. 203- ASF remittance.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1654625838148_Circular no. 202 - CGS PMS- Revision in Scheme Guidelines and Extension of the Lending period_Final.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1693851221636_Circular no. 202- Credit Guarantee Scheme for PM SVANidhi %E2%80%93 Revised Guidelines.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1651078907767_Circular no 201 with Annexure.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1700828162172_%E0%A4%B9%E0%A4%BF%E0%A4%A8%E0%A5%8D%E0%A4%A6%E0%A5%80 Circular no 201 -CGSSD.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1649330368486_Circular no. 200 - Credit Guarantee Scheme for PM SVANidhi %E2%80%93 Extension of Scheme beyond March 22.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1693851750842_hindeeCircular no. 200- Continuation of PMS.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1647038585241_Circular no. 199 - Udyog Aadhaar_updated.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1700828181634_%E0%A4%B9%E0%A4%BF%E0%A4%A8%E0%A5%8D%E0%A4%A6%E0%A5%80 Circular no. 199 - Udyog Aadhaar_updated.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1646671238480_Circular 198 for Extention in the CGSSD timeline.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1693851922226_Circular 198 for Extention in the CGSSD timeline - FINAL.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1647520470760_Circular no. 197 - Eligibility of Small Finance Bank V1.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1693851856801_%E0%A4%B9%E0%A4%BF%E0%A4%A8%E0%A5%8D%E0%A4%A6%E0%A5%80 Circular no. 197 - Eligibility of Small Finance Bank.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1645813400842_196.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1645813031882_Circular no. 195 - Inclusion of Wholesale Trade and Edu.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1693851838320_%E0%A4%B9%E0%A4%BF%E0%A4%A8%E0%A5%8D%E0%A4%A6%E0%A5%80 Circular no. 195 - Inclusion of Wholesale Trade and Edu.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1643911676896_Circular no. 194 - Inclusion of NSUCB StCB and DCCB (002).pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1693851965750_Circular no. 194 - Inclusion of NSUCB%2C StCB and DCCB.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1642682792079_CGTMSE Circular 193- Inspection of CGTMSE covered accounts.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1642612481924_Circular no. 192 - Clarification in respect of updation of Outsatanding Amt for WC accounts.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1693851950071_Circular no. 192 - Clarification in respect of updation of Outsatanding Amt for WC accounts.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1642598376662_REV_Circular no. 191 - Clarification on Hybrid Model Rev.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1693851938100_Circular no. 191 - Clarification on Hybrid Model.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1642612435346_REV_ Circular no. 190 - Clarification on charging of fee for WC.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1637667604994_Circular no. 189 - Eligibility of FPO under CGTMSE _final.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1637604934484_Circular No 188 for audit certificate.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1633870635262_Circular no. 187 - Allowing submission of application anytime- Final.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1633958523782_Circular no. 186 - Increase in the threshold for Waiver of Legal Action_Final.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1633958508527_Circular no. 185 - RRBs- Eligibility Criteria and Retail Allowed_Final.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1633373375159_Circular 184.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1631630126368_Circular no. 183 - Credit Guarantee Scheme for PM SVANidhi %E2%80%93 Credit Guarantee Extension on Second Tranche.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1629474678077_Circular No. 182.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1623258664602_Circular no. -181 NBFC   .pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1620413560709_Circular No 180.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1619599695825_Circular no. 179 - CGS PMS- Process Modification.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1618584605767_Circular no. 178 - Online Payment Process of Tenure Fee..pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1617634975175_Final Circular 177 for Extention in the CGSSD timeline.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1617300602504_Circular no. 176 - NBFC.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1610534948807_Circular_No.175.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1610534893423_Circular_No.174_Annuxure-I.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1622571364238_Circular_No.174_Annexure-II.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1622573864948_Circular_No.174.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1610534781274_Circular_No.173.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1610534699710_Circular_No.172_Operational_Guidelines.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1622571622885_Circular_No.172_FAQ.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1622574052028_Circular_No.172.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1610534595121_Circular_No.171.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1610534541687_Subdebt_Scheme_Guidilines.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1633540886832_Circular_No.170.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1633541021116_FAQs_on_Sub-Debt_Scheme.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1610534437312_Circular_No.169.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1610534382924_Circular_No.168.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1610534314402_Circular_No.167.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1610534253007_Circular_No.166.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1610534202513_Circular_No.165.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1610534102398_Circular_No.164.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1610534029199_Circular_No.163.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1610533985471_Circular_No.162.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1610533907624_Circular_No.161.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1610533864599_Circular_No.160.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1610533717054_Circular_No.158.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1610533801534_Circular_No.159.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1610533398831_Circular_No.155.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1610533593796_Circular_No.156.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1610533650170_Circular_No.157.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1610533305390_Circular_No.154.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1610533188934_Circular_No.153.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1610466843809_Circular_No.151.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1610533088323_Circular_No.152.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1529006104582_Circular No142B Clarification on charge on securities.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1528997358114_Circular No.150- 2018-19 - Change of Office Address and Telephone Numbers.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1528733504995_Circular 149 -2018%E2%80%9319- Tenure for working capital facility - Modification in CGS.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1528140049145_Circular 148- 2017-18 %E2%80%93 Refund of Annual Guarantee Fee.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1528140003890_Circular 146 - 2017-18 %E2%80%93 Udyog Aadhaar Number Mandatory for Guarantee coverage.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1528140026231_Circular 147- 2017-18 %E2%80%93 Coverage of unsecured loan for NBFCs.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1528139983318_Circular 145- 2017-18 - Modifications in the guidelines for lodgment of claim.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1633603014526_Circular_No.143.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1528139948904_Circular 144 -2017-18- Waiver of Initiation of Legal Action in respect of smaller loans.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1528139664447_Circular 139- 2017-18 -Charging of Annual Guarantee Fee (AGF) on Outstanding Amount.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1528139700599_Circular 140- 2017-18 -Increase in the extent of guarantee coverage for proposals above %E2%82%B950 lakh.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1528139726822_Circular 141- 2017-18 %E2%80%93 Coverage of Retail Trade under Credit Guarantee Scheme.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1529081281665_Circular 142- 2017-18 %E2%80%93 Partial Collateral Security under Credit Guarantee Scheme.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1528733214253_Circular 141 A- 2017-18 %E2%80%93 Modification - Coverage of Retail Trade.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1529081475374_Circular 142 A - 2017-18 %E2%80%93 Modification - coverage of Partial Collateral Security.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1632012426981_Circular_No.140A.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1528139638540_Circular 138- 2017-18- Introduction of payout cap on claim settlement.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1528732703438_Circular 134 A - 2017-18 - Addendum.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1528139593377_Circular 136- 2017-18 - Regarding Search Facility using ITPAN.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1528139615207_Circular 137- 2017-18 - Regarding Coverage of unsecured loans for NBFCs..pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1528139563752_Circular 135- 2017-18 - Modification in the guidelines for the settlement of second final installment of claim..pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1528139508123_Circular 134 - 2017-18 - Aadhaar Number in Guarantee Application Form.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1528139486275_Circular 133- 2017-18 - Credit Guarantee Scheme (CGS) - Introduction of new module for updating GSTIN for live cases.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1528139459074_Circular 132  2017-18 - regarding Udyog Aadhar Number in Guarantee Application Form..pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1633520465349_131.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1681207740025_Circular No. 130-2017-18.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1528139286165_Circular 129  2017-18 - regarding Introduction of Goods %26 Services Tax (GST).pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1528139225309_Circular 128 - 2017-18 - regarding Udyog Aadhar Number in Guarantee Application Form..pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1633521341307_127_Eng.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1633521651962_Circular No126.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1633522151279_125.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1528138848169_Circular 124-  2016-17 - Receipt of Guarantee Fee (GF) through RTGS NEFT - Modification in existing procedure..pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1528138818412_Circular 123- 2016 - 17 regarding Credit Guarantee Scheme for Non-Banking Finance Companies (NBFCs).pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1528138772744_CIRCULAR 122 - 2016 - 17 -CREDIT GUARANTEE SCHEME (CGS) %E2%80%93 RECOVERY BY MLIS AFTER SETTLEMENT OF CGTMSE CLAIM.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1528138747045_Circular 121- 2016-17 -Modification in the Credit Guarantee Scheme (CGS) %E2%80%93 Increase in ceiling of coverage.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1528138710510_Circular 120- 2016-17- Feedback on inspections conducted by CGTMSE.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1681207698683_Circular No. 119-2016-17.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1681207670240_Circular No. 118 -2016-17.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1528138521944_Circular 116 - 2016-17 Introduction of new query module.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1668428102673_Circular 117.pdf.png&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1528138494843_Circular 115- 2016-17 Credit Guarantee Scheme (CGS) - Introduction of new module for modifying borrower details and tenure.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1528138460515_Circular 114- 2016-17 Review of Interest cap and other registration criteria of Regional Rural Banks (RRBs) as Member Lending Institutions (MLIs) of CGTMSE.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1528138436127_Circular 113- 2016-17 Credit Guarantee Scheme (CGS) %E2%80%93 Introduction of new module for Updating Recovery Details..pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1528138325528_Circular 112- 2015-16 Modification in Guarantee Application Form in CGTMSE Portal..pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1528138302149_Circular 111 - 2015-16 regarding Credit Guarantee Scheme (CGS) %E2%80%93 Introduction of new module for upgradation of NPA cases.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1528138267059_Circular 110- 2015-16 Subrogation of rights and recoveries on account of claims paid.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1528138243506_Circular 109- 2015-16 regarding Modification in timelines for delay in marking of NPA in CGTMSE portal.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1528138215160_Circular 108 - 2015-16 Charging of ASF AGF at differential rates - Marking of NPAs.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1665572609000_Circular 107.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1528138107889_Circular 106- 2015-16 Modification in time lines for delay in marking of NPA in CGTMSE portal.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1528138083723_Circular 105- 2015-16 Credit Guarantee Scheme (CGS) under CGTMSE- Lodging of ineligible activities by MLIs.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1528138056051_Circular 104 - 2015-16 Not- acceptance of NON-CTS DD's.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1528138012547_Circular 103- 2015-16 Re-registration of Regional Rural Banks (RRBs).pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1528137985264_Circular 102- 2015-16 Credit Guarantee Scheme (CGS) - Modification in the Guarantee Claim Settlement Process.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1528137881581_Circular 100- 2015-16 Modifications in the Interest Rate Cap under Credit Guarantee Scheme (CGS) of CGTMSE.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1528137917692_Circular 101- 2015-16 Modifications in the Interest Rate Cap under Credit Guarantee Scheme (CGS) of CGTMSE.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1528137854925_Circular 99- 2015-16 (Review of Interest cap and other registration criteria of Regional Rural Banks (RRBs) as Member Lending Institutions (MLIs) of CGTMSE).pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1528137741738_Circular 97- 2015-16 (Modifications in the Interest Rate Cap under Credit Guarantee Scheme (CGS) of CGTMSE).pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1528137829298_Circular 98- 2015-16 (Modifications in the Interest Rate Cap under Credit Guarantee Scheme (CGS) of CGTMSE).pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1528137709231_Circular 96 - 2015-16 (Up-gradation of NPA cases in CGTMSE portal).pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1528135001401_Circular 94- 2015-16 (Modifications in the Interest Rate Cap under Credit Guarantee Scheme (CGS) of CGTMSE).pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1528135031734_Circular 95- 2015-16 (Modifications in the Interest Rate Cap under Credit Guarantee Scheme (CGS) of CGTMSE).pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1528134960870_Circular 93- 2015-16 (Toll free number of CGTMSE).pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1528134925430_Circular 92- 2015-16 - Charging of Annual Service Fee (ASF) Annual Guarantee Fee (AGF) at differential rates depending upon NPA levels of MLIs.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1528134883875_Circular 91- 2015-16 (Marking of correct NPA amount in CGTMSE portal)..pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1528134848740_Circular 90- 2015-16 - Suspension of Guarantee Approvals under Credit Guarantee Scheme.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1528134779179_Circular 88 - 2015-16- Charging of Annual Service Fee (ASF)  Annual Guarantee Fee (AGF) at differential rates depending upon NPA levels of MLIs.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1528134818549_Circular 89 - 2015-16- Classification of Sector Activity in CGTMSE Portal.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1633522797530_Follow up of recovery after settlement of CGTMSE claim.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1528134748573_Circular 87 - 2014-15 - Credit Guarantee Scheme (CGS) - Prior Intimation of Change of Office Address.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1528134719451_Circular 86- 2014-15 Re-registration of Regional Rural Banks (RRBs).pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1528134685046_Circular 85-2014-15 - Remittance of Guarantee Fee (GF) by MLIs.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1528134660815_Circular 84- 2014-15 - Remittance of Guarantee Fee (GF) by MLIs.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1528134635144_Circular 83 - 2014-15 - Special focus on coverage of young entrepreneurs under the Credit Guarantee Scheme (CGS).pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1528134579559_Circular 81- 2014-15 - Modifications in existing guidelines for payment of Annual Service Fee Annual Guarantee Fee.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1528134448281_Circular- 80- 2014-15 Review of Interest cap and other registration criteria of Regional Rural Banks (RRBs) as Member Lending Institutions (MLIs) of CGTMSE.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1528134409571_Circular 79 - 2013-14 - Review of Interest cap and other registration criteria of Regional Rural Banks (RRBs) as Member Lending Institutions (MLIs) of CGTMSE.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1528134373999_Circular 78 - 2013-14 - Credit Guarantee Scheme (CGS) - Modification in the Guarantee Claim Settlement Process.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1528134342931_Circular 77- 2013-14 - Payment of of Annual Service Fee (ASF) Annual Guarantee Fee (AGF) - Furnishing of RP Statement to CGTMSE.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1528134311974_Circular 76 - 2013-14 - Restructured accounts - Relaxations in guidelines for lodgment of claims by MLIs under CGS.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1528126800656_Circular 75 - 2013-14 - Modification in procedure of allocation of Annual Service Fee (ASF) Annual Guarantee Fee (AGF).pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1528126760757_Circular 74 - 2013-14 - Receipt of Guarantee Fee (GF) through RTGS NEFT - Modification in existing procedure.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1528126728833_Circular 73- 2013-14 - Credit Guarantee Scheme (CGS) - Claim lodgement.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1528126067576_Circular 72 - 2013-14 - Review of registration criteria as Member Lending Institution (MLI) under Credit Guarantee Scheme (CGS) of CGTMSE.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1528125912549_Circular 71- 2013-14 - Modifications in the Interest Rate Cap under Credit Guarantee Scheme (CGS) of CGTMSE.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1528125872260_Circular 70 - 2013-14 - Modifications to the Credit Guarantee Scheme (CGS) of CGTMSE.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1528125217795_Circular 69 - 2013-14 - Modification in the online NPA updation form and Claim lodgement form.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1528125173725_Circular 68 - 2013-14 - Claims Settlement - Submission of Information.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1528125137320_Circular 67 - 2013-14 - Annual Guarantee Fee Service Fee - Payment of Service Tax.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1528125095984_Circular 66- 2013-14 - Claims Settlement - Details of Remittance - Communication to MLIs.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1528125059389_Circular 65 - 2013-14 - Applicability of service Tax to CGTMSE.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1681207651235_Circular No. 64 - 2013-14.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1528124996084_Circular 63- 2013-14 - Procedure for collection of Fees under Credit Guarantee Scheme.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1528124957521_Circular 62- 2012-13 - Modifications to the Credit Guarantee Scheme (CGS).pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1528732549770_Circular 61A - Payments through RTGS NEFT.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1681207635703_Circular No. 61-2012-13.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1632012994086_Office-converted.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1632013281045_Office-converted (1).pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1633523366154_60.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1528124861680_Circular 60 - Updation of NPA details in online system.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1633523748459_Updation and Deadline for NPA declaration.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1633523125349_Updation of Member Address.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1528124840806_Circular 59- Modification in procedure for payment of Annual Service Fee (ASF).pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1528124809564_Circular 58 -Credit Guarantee Scheme (CGS) - procedure for Invocation of guarantee and preferment of claim.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1528124781059_Circular 57 Credit Guarantee Scheme- Procedure for Invocation of guarantee and preferment of claim.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1528124712420_Circular 55-Closure of Guaranteed Accounts under CGS.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1528124751359_Circular 56 Modifications to the Credit Guarantee Scheme (CGS).pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1633523913712_Change in office timings.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1528124686921_Circular 54 - Office of the Development Commissioner (Handicrafts)- Clarification on eligibility of activities.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1528124660159_Circular 53 - Closure of Guaranteed Accounts under Credit Guarantee Scheme (CGS).pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1528124631324_Circular 52 - Development Commissioner (Handicrafts) %5BDC(Handicrafts)%5D - Placement of Funds with CGTMSE.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1528124600799_Circular 51 - Modification in extent of guarantee cover under the Credit Guarantee Scheme (CGS).pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1528124572627_Circular 50 - Increase in ceiling of coverage.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1528124547886_Circular 49 - Credit Guarantee Scheme (CGS) - Payment of Guarantee Fee (GF) Annual Service Fee (ASF) - Clarification.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1528124508771_Circular 48 - Credit Guarantee Scheme (CGS) - Modification in the procedure for Invocation of Guarantee and Preferment of Claim..pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1528124455000_Circular 46 - Coverage of Units promoted by SC ST entrepreneurs under Credit Guarantee Scheme.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1528124480148_Circular 47 - Withdrawal of LIC Coverage for Chief Promoters of Credit Guarantee Scheme guaranteed units.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1528124426161_Circular 45 - Credit Guarantee Scheme (CGS) - Modification in Guarantee Fee(GF) and Annual service Fee (ASF) structure.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1528124370624_Circular 44 - Life Insurance cover for Chief Promoters of units with.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1528124347515_Circular 43 - Credit Guarantee Fund Trust for Micro and Small Enterprises (CGTMSE).pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1528124319683_Circular 42 - Micro and Small Enterprises Fund for North Eastern Region (NER).pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1528124293020_Circular 41 - One time extension of time period for lodgement of application for guarantee cover under.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1528124261781_Circular 40 - Financial Sector Plan for the State of Sikkim - Modifications in the Credit Guarantee Scheme.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1528124231094_Circular 39 - Modifications in the Credit Guarantee Scheme.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1528124206938_Circular 38 - Closure of Collecting Bank Accounts.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1528124133039_Circular 36 - Modifications in the Credit Guarantee Scheme.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1528124185355_Circular 37 - Financial Sector Plan for the North Eastern Region- Modifications in the Credit Guarantee Scheme.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1528124100740_Circular 35 - Differential Pricing based on slab of Coverage.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1528124068293_Circular 34 - One time extension of time period for lodgment of application for guarantee cover under CGS.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1528123738935_Circular 33 - Life Insurance cover for Chief Promoter of units with guarantee cover under CGS.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1528121054688_Circular 32 - One time extension of time period for lodgment of application for guarantee cover under CGS.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1528121020344_Circular 31 - Credit Guarantee Scheme - Changes in Guarantee fee structure.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1528120974875_Circular 30 - Credit Guarantee Scheme - Changes in Guarantee fee structure - Procedure for remittance.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1528120935040_Circular 29 - Eligibility of credit facilities to Agri-Clinics and Agri-Business Centres (ACABCs) under Credit Guarantee Scheme (CGS) of CGTSI.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1528120902304_Circular 28 - Eligibility of credit facilities extended to Handicrafts artisans under Credit Guarantee Scheme (CGS) of CGTSI.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1528120834549_Circular 26 - Credit Guarantee Scheme - Changes in Guarantee fee structure.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1528120868156_Circular 27 - Credit Guarantee Scheme - Changes in Guarantee fee structure.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1528117964510_Circular 25 - Eligibility of REGP Scheme of KVIC under Credit Guarantee Fund Scheme for Small Industries (CGFSI).pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1528117934826_Circular 24 - Credit Guarantee Scheme (CGS) - New organization - wide IT System - Problems in Login.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1528117905119_Circular 23 - Modifications in the Credit Guarantee Fund Scheme for Small Industries (CGS).pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1528117877418_Circular 22 - Credit Guarantee Scheme (CGS) - Switch over to new Organization-wide IT System.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1528117844598_Circular 21 - Modifications in the Credit Guarantee Fund Scheme for Small Industries (CGS).pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1528117801620_Circular 19 - Modifications Cancellation of Applications Lodged for Guarantee Cover.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1528117763525_Circular 18 - Thinclient Software - Modifications.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1528117658619_Circular 17 - Communication is the Key.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1528117635552_Circular 16 - Credit Guarantee Fund Scheme for Small Industries (CGFSI) Invocation of Guarantee - Revised Claim Form for first instalment.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1528117600640_Circular 15 - Workshops Seminars on CGTSI Scheme.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1528117575442_Circular 14 - Credit Guarantee Scheme (CGFSI) - Clarifications.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1528117546977_Circular 13 - Credit Guarantee Fund Scheme for Small Industries (CGFSI).pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1528117514438_Circular 12 - Payment of ASF for FY 2003 in respect of Guaranteed Accounts.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1528117485770_Circular 11 - Credit Guarantee Fund Scheme for Small Industries (CGFSI) - Procedure.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1528117449522_Circular 10 - Payment of Annual Service Fee On accounts guaranteed by CGTSI.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1528117421451_Circular 9 - Credit Guarantee Scheme - Lodgment of Applications by floppy.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1528117391154_Circular 8 - Credit Guarantee Scheme (CGFSI) - Minimum credit limit for Guarantee Cover.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1528117366521_Circular 7 - Interest on term loans of guaranteed accounts.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1528117337826_Circular 6 - Credit Guarantee Scheme (CGFSI) - Rephasement of guaranteed accounts.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1528117247176_Circular 4 - Credit Guarantee Scheme - Modifications.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1528117269279_Circular 5 - CGFSI - Clarification Regarding IT PAN.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1528117215698_Circular 3 - Credit Advice by Member Lending Institutions.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1528116873474_Circular 2 - Modifications in the Credit Guarantee Scheme.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "View",
+        "url": "https://www.cgtmse.in/Default/ViewFile/?id=1528116234576_Circular 1 - Credit Guarantee Fund Scheme for Small Industries.pdf&path=Circular",
+        "hierarchy": [
+            "Circulars"
+        ],
+        "asset_type": "pdf",
+        "downloaded": false
+    },
+    {
+        "title": "Request for Proposal for Selection of Service Provider for Development, Implementation and Managed Maintenance Service of  Guarantee Management System (GMS) Request for Proposal for Selection of Service Provider for Development, Implementation and Managed Maintenance Service of  Guarantee Management System (GMS)",
+        "url": "https://www.cgtmse.in/Tenders/TenderDetails/56",
+        "hierarchy": [
+            "Tenders"
+        ],
+        "asset_type": "html",
+        "downloaded": false
+    },
+    {
+        "title": "Request for Proposal for Selection of Service Provider for Oracle Cloud Infrastructure Services and Managed Services Request for Proposal for Selection of Service Provider for Oracle Cloud Infrastructure Services and Managed Services",
+        "url": "https://www.cgtmse.in/Tenders/TenderDetails/55",
+        "hierarchy": [
+            "Tenders"
+        ],
+        "asset_type": "html",
+        "downloaded": false
+    },
+    {
+        "title": "Extension of date for submission of bids Extension of date for submission of bids",
+        "url": "https://www.cgtmse.in/Tenders/TenderDetails/54",
+        "hierarchy": [
+            "Tenders"
+        ],
+        "asset_type": "html",
+        "downloaded": false
+    },
+    {
+        "title": "Request for Proposal (RfP) for Appointment of Consultant to provide Advisory Services for design of policy, operational process, support in creation of appropriate digital platform (UDAAN Portal), identification & on-boarding of member lending institutions and implementation, assistance and support for UDAAN Portal Request for Proposal (RfP) for Appointment of Consultant to provide Advisory Services for design of policy, operational process, support in creation of appropriate digital platform (UDAAN Portal), identification & on-boarding of member lending institutions and implementation, assistance and support for UDAAN Portal",
+        "url": "https://www.cgtmse.in/Tenders/TenderDetails/53",
+        "hierarchy": [
+            "Tenders"
+        ],
+        "asset_type": "html",
+        "downloaded": false
+    },
+    {
+        "title": "Pre-Bid Response – Implementation of Guarantee Management System (GMS) Pre-Bid Response – Implementation of Guarantee Management System (GMS)",
+        "url": "https://www.cgtmse.in/Tenders/TenderDetails/52",
+        "hierarchy": [
+            "Tenders"
+        ],
+        "asset_type": "html",
+        "downloaded": false
+    },
+    {
+        "title": "Pre-bid Clarification Pre-bid Clarification",
+        "url": "https://www.cgtmse.in/Tenders/TenderDetails/51",
+        "hierarchy": [
+            "Tenders"
+        ],
+        "asset_type": "html",
+        "downloaded": false
+    },
+    {
+        "title": "Extension of submission date for cloud services and managed services Extension of submission date for cloud services and managed services",
+        "url": "https://www.cgtmse.in/Tenders/TenderDetails/50",
+        "hierarchy": [
+            "Tenders"
+        ],
+        "asset_type": "html",
+        "downloaded": false
+    },
+    {
+        "title": "Extension of GMS Bid submission Extension of GMS Bid submission",
+        "url": "https://www.cgtmse.in/Tenders/TenderDetails/49",
+        "hierarchy": [
+            "Tenders"
+        ],
+        "asset_type": "html",
+        "downloaded": false
+    },
+    {
+        "title": "GMS-RfP-Commercial Bid Form 4 GMS-RfP-Commercial Bid Form 4",
+        "url": "https://www.cgtmse.in/Tenders/TenderDetails/48",
+        "hierarchy": [
+            "Tenders"
+        ],
+        "asset_type": "html",
+        "downloaded": false
+    },
+    {
+        "title": "Extension of Time EoI Extension of Time EoI",
+        "url": "https://www.cgtmse.in/Tenders/TenderDetails/47",
+        "hierarchy": [
+            "Tenders"
+        ],
+        "asset_type": "html",
+        "downloaded": false
+    },
+    {
+        "title": "Request for Proposal for Development of Udaan portal Request for Proposal for Development of Udaan portal",
+        "url": "https://www.cgtmse.in/Tenders/TenderDetails/46",
+        "hierarchy": [
+            "Tenders"
+        ],
+        "asset_type": "html",
+        "downloaded": false
+    },
+    {
+        "title": "RfP for Renewal of Annual Technical Support (ATS) for Oracle Software Licenses RfP for Renewal of Annual Technical Support (ATS) for Oracle Software Licenses",
+        "url": "https://www.cgtmse.in/Tenders/TenderDetails/41",
+        "hierarchy": [
+            "Tenders"
+        ],
+        "asset_type": "html",
+        "downloaded": false
+    },
+    {
+        "title": "RfP for engaging services of suitably experienced Consultant for Business Process Re-engineering and implementation of Enterprise Risk Management Framework in CGTMSE RfP for engaging services of suitably experienced Consultant for Business Process Re-engineering and implementation of Enterprise Risk Management Framework in CGTMSE",
+        "url": "https://www.cgtmse.in/Tenders/TenderDetails/40",
+        "hierarchy": [
+            "Tenders"
+        ],
+        "asset_type": "html",
+        "downloaded": false
+    },
+    {
+        "title": "RfP for Data Analytics Services for CGTMSE RfP for Data Analytics Services for CGTMSE",
+        "url": "https://www.cgtmse.in/Tenders/TenderDetails/39",
+        "hierarchy": [
+            "Tenders"
+        ],
+        "asset_type": "html",
+        "downloaded": false
+    },
+    {
+        "title": "RfP for Data Analytics Services for CGTMSE RfP for Data Analytics Services for CGTMSE",
+        "url": "https://www.cgtmse.in/Tenders/TenderDetails/38",
+        "hierarchy": [
+            "Tenders"
+        ],
+        "asset_type": "html",
+        "downloaded": false
+    },
+    {
+        "title": "RfP for Annual S/w Subscription and Support Renewal for IBM Domino Licenses for 2017-18 RfP for Annual S/w Subscription and Support Renewal for IBM Domino Licenses for 2017-18",
+        "url": "https://www.cgtmse.in/Tenders/TenderDetails/36",
+        "hierarchy": [
+            "Tenders"
+        ],
+        "asset_type": "html",
+        "downloaded": false
+    },
+    {
+        "title": "RfP for Oracle ATS renewal for 2017-18 RfP for Oracle ATS renewal for 2017-18",
+        "url": "https://www.cgtmse.in/Tenders/TenderDetails/35",
+        "hierarchy": [
+            "Tenders"
+        ],
+        "asset_type": "html",
+        "downloaded": false
+    },
+    {
+        "title": "RfP for Selection of HR Agency for providing Off-roll Manpower on contract basis RfP for Selection of HR Agency for providing Off-roll Manpower on contract basis",
+        "url": "https://www.cgtmse.in/Tenders/TenderDetails/34",
+        "hierarchy": [
+            "Tenders"
+        ],
+        "asset_type": "html",
+        "downloaded": false
+    },
+    {
+        "title": "RfP for Application S/w Maintenance, Support & Managed Services RfP for Application S/w Maintenance, Support & Managed Services",
+        "url": "https://www.cgtmse.in/Tenders/TenderDetails/33",
+        "hierarchy": [
+            "Tenders"
+        ],
+        "asset_type": "html",
+        "downloaded": false
+    },
+    {
+        "title": "RfP for Annual Software Subscription and Support Renewal for IBM Domino Licenses RfP for Annual Software Subscription and Support Renewal for IBM Domino Licenses",
+        "url": "https://www.cgtmse.in/Tenders/TenderDetails/32",
+        "hierarchy": [
+            "Tenders"
+        ],
+        "asset_type": "html",
+        "downloaded": false
+    },
+    {
+        "title": "RfP for Oracle ATS renewal and Purchase of new licenses RfP for Oracle ATS renewal and Purchase of new licenses",
+        "url": "https://www.cgtmse.in/Tenders/TenderDetails/31",
+        "hierarchy": [
+            "Tenders"
+        ],
+        "asset_type": "html",
+        "downloaded": false
+    },
+    {
+        "title": "RfP for Application S/w Maintenance, Support & Managed Services RfP for Application S/w Maintenance, Support & Managed Services",
+        "url": "https://www.cgtmse.in/Tenders/TenderDetails/30",
+        "hierarchy": [
+            "Tenders"
+        ],
+        "asset_type": "html",
+        "downloaded": false
+    },
+    {
+        "title": "RfP for renewal of s/w support for Symantec for SEP licenses RfP for renewal of s/w support for Symantec for SEP licenses",
+        "url": "https://www.cgtmse.in/Tenders/TenderDetails/29",
+        "hierarchy": [
+            "Tenders"
+        ],
+        "asset_type": "html",
+        "downloaded": false
+    },
+    {
+        "title": "RfP for Purchase of PCs and Printers under buyback RfP for Purchase of PCs and Printers under buyback",
+        "url": "https://www.cgtmse.in/Tenders/TenderDetails/28",
+        "hierarchy": [
+            "Tenders"
+        ],
+        "asset_type": "html",
+        "downloaded": false
+    },
+    {
+        "title": "RfP for Annual Software Subscription and Support Renewal for IBM Domino Licenses RfP for Annual Software Subscription and Support Renewal for IBM Domino Licenses",
+        "url": "https://www.cgtmse.in/Tenders/TenderDetails/27",
+        "hierarchy": [
+            "Tenders"
+        ],
+        "asset_type": "html",
+        "downloaded": false
+    },
+    {
+        "title": "RfP for Renewal of Annual Technical Support (ATS) for Oracle S/w Licenses RfP for Renewal of Annual Technical Support (ATS) for Oracle S/w Licenses",
+        "url": "https://www.cgtmse.in/Tenders/TenderDetails/26",
+        "hierarchy": [
+            "Tenders"
+        ],
+        "asset_type": "html",
+        "downloaded": false
+    },
+    {
+        "title": "Empanelment of HR Agency for providing of personnel for House-keeping / Sanitation services and other staff as may be required on \"off roll\" basis Empanelment of HR Agency for providing of personnel for House-keeping / Sanitation services and other staff as may be required on \"off roll\" basis",
+        "url": "https://www.cgtmse.in/Tenders/TenderDetails/25",
+        "hierarchy": [
+            "Tenders"
+        ],
+        "asset_type": "html",
+        "downloaded": false
+    },
+    {
+        "title": "RfP for purchase of Licenses & Renewal of software support for Symantec Endpoint Protection Licenses RfP for purchase of Licenses & Renewal of software support for Symantec Endpoint Protection Licenses",
+        "url": "https://www.cgtmse.in/Tenders/TenderDetails/24",
+        "hierarchy": [
+            "Tenders"
+        ],
+        "asset_type": "html",
+        "downloaded": false
+    },
+    {
+        "title": "RfP for purchase of 15 MS Office 2013 standard Licenses RfP for purchase of 15 MS Office 2013 standard Licenses",
+        "url": "https://www.cgtmse.in/Tenders/TenderDetails/23",
+        "hierarchy": [
+            "Tenders"
+        ],
+        "asset_type": "html",
+        "downloaded": false
+    },
+    {
+        "title": "RPF For Date Centre Hosting and Network Connectivity Services RPF For Date Centre Hosting and Network Connectivity Services",
+        "url": "https://www.cgtmse.in/Tenders/TenderDetails/22",
+        "hierarchy": [
+            "Tenders"
+        ],
+        "asset_type": "html",
+        "downloaded": false
+    },
+    {
+        "title": "RfP For Date Centre Hosting and Network Connectivity Services RfP For Date Centre Hosting and Network Connectivity Services",
+        "url": "https://www.cgtmse.in/Tenders/TenderDetails/21",
+        "hierarchy": [
+            "Tenders"
+        ],
+        "asset_type": "html",
+        "downloaded": false
+    },
+    {
+        "title": "Tender document for Renewal of Oracle ATS Tender document for Renewal of Oracle ATS",
+        "url": "https://www.cgtmse.in/Tenders/TenderDetails/20",
+        "hierarchy": [
+            "Tenders"
+        ],
+        "asset_type": "html",
+        "downloaded": false
+    },
+    {
+        "title": "Tender document for Annual Software subscription and support renewal for IBM Domino Licenses Tender document for Annual Software subscription and support renewal for IBM Domino Licenses",
+        "url": "https://www.cgtmse.in/Tenders/TenderDetails/19",
+        "hierarchy": [
+            "Tenders"
+        ],
+        "asset_type": "html",
+        "downloaded": false
+    },
+    {
+        "title": "RfP for Off Roll Personnel HR Process Management(Revised) RfP for Off Roll Personnel HR Process Management(Revised)",
+        "url": "https://www.cgtmse.in/Tenders/TenderDetails/18",
+        "hierarchy": [
+            "Tenders"
+        ],
+        "asset_type": "html",
+        "downloaded": false
+    },
+    {
+        "title": "RfP for Off Roll Personnel HR Process Management RfP for Off Roll Personnel HR Process Management",
+        "url": "https://www.cgtmse.in/Tenders/TenderDetails/17",
+        "hierarchy": [
+            "Tenders"
+        ],
+        "asset_type": "html",
+        "downloaded": false
+    },
+    {
+        "title": "RfP for Off Roll Personnel HR Process Management RfP for Off Roll Personnel HR Process Management",
+        "url": "https://www.cgtmse.in/Tenders/TenderDetails/16",
+        "hierarchy": [
+            "Tenders"
+        ],
+        "asset_type": "html",
+        "downloaded": false
+    },
+    {
+        "title": "RfP for renewal of Annual Software SUbscription and Support renewal for IBM Lotus Domino Licenses RfP for renewal of Annual Software SUbscription and Support renewal for IBM Lotus Domino Licenses",
+        "url": "https://www.cgtmse.in/Tenders/TenderDetails/15",
+        "hierarchy": [
+            "Tenders"
+        ],
+        "asset_type": "html",
+        "downloaded": false
+    },
+    {
+        "title": "RFP for renewal of Oracle ATS RFP for renewal of Oracle ATS",
+        "url": "https://www.cgtmse.in/Tenders/TenderDetails/14",
+        "hierarchy": [
+            "Tenders"
+        ],
+        "asset_type": "html",
+        "downloaded": false
+    },
+    {
+        "title": "RfP for Outsourcing of maintenance and management of Application Software RfP for Outsourcing of maintenance and management of Application Software",
+        "url": "https://www.cgtmse.in/Tenders/TenderDetails/13",
+        "hierarchy": [
+            "Tenders"
+        ],
+        "asset_type": "html",
+        "downloaded": false
+    },
+    {
+        "title": "RfP for Outsourcing of maintenance and management of Application Software RfP for Outsourcing of maintenance and management of Application Software",
+        "url": "https://www.cgtmse.in/Tenders/TenderDetails/12",
+        "hierarchy": [
+            "Tenders"
+        ],
+        "asset_type": "html",
+        "downloaded": false
+    },
+    {
+        "title": "RfP for Outsourcing of maintenance and management of Application Software RfP for Outsourcing of maintenance and management of Application Software",
+        "url": "https://www.cgtmse.in/Tenders/TenderDetails/11",
+        "hierarchy": [
+            "Tenders"
+        ],
+        "asset_type": "html",
+        "downloaded": false
+    },
+    {
+        "title": "RFP for procurement of IBM Lotus Licenses RFP for procurement of IBM Lotus Licenses",
+        "url": "https://www.cgtmse.in/Tenders/TenderDetails/10",
+        "hierarchy": [
+            "Tenders"
+        ],
+        "asset_type": "html",
+        "downloaded": false
+    },
+    {
+        "title": "RFP for procurement of Oracle Licenses RFP for procurement of Oracle Licenses",
+        "url": "https://www.cgtmse.in/Tenders/TenderDetails/9",
+        "hierarchy": [
+            "Tenders"
+        ],
+        "asset_type": "html",
+        "downloaded": false
+    },
+    {
+        "title": "RFP for procurement of Toad Licenses RFP for procurement of Toad Licenses",
+        "url": "https://www.cgtmse.in/Tenders/TenderDetails/8",
+        "hierarchy": [
+            "Tenders"
+        ],
+        "asset_type": "html",
+        "downloaded": false
+    },
+    {
+        "title": "RFP for Renewal of Symantec Protection Suite Licenses RFP for Renewal of Symantec Protection Suite Licenses",
+        "url": "https://www.cgtmse.in/Tenders/TenderDetails/7",
+        "hierarchy": [
+            "Tenders"
+        ],
+        "asset_type": "html",
+        "downloaded": false
+    },
+    {
+        "title": "RFP for procurement of Oracle Licenses RFP for procurement of Oracle Licenses",
+        "url": "https://www.cgtmse.in/Tenders/TenderDetails/6",
+        "hierarchy": [
+            "Tenders"
+        ],
+        "asset_type": "html",
+        "downloaded": false
+    },
+    {
+        "title": "RFP for procurement of Lotus Domino/Notes Licenses RFP for procurement of Lotus Domino/Notes Licenses",
+        "url": "https://www.cgtmse.in/Tenders/TenderDetails/5",
+        "hierarchy": [
+            "Tenders"
+        ],
+        "asset_type": "html",
+        "downloaded": false
+    },
+    {
+        "title": "RFP for procurement of MS Office Licenses RFP for procurement of MS Office Licenses",
+        "url": "https://www.cgtmse.in/Tenders/TenderDetails/4",
+        "hierarchy": [
+            "Tenders"
+        ],
+        "asset_type": "html",
+        "downloaded": false
+    },
+    {
+        "title": "RFP for procurement of Symantec Licenses RFP for procurement of Symantec Licenses",
+        "url": "https://www.cgtmse.in/Tenders/TenderDetails/3",
+        "hierarchy": [
+            "Tenders"
+        ],
+        "asset_type": "html",
+        "downloaded": false
+    },
+    {
+        "title": "RFP for procurement of PCs,Laptops and Monitors RFP for procurement of PCs,Laptops and Monitors",
+        "url": "https://www.cgtmse.in/Tenders/TenderDetails/2",
+        "hierarchy": [
+            "Tenders"
+        ],
+        "asset_type": "html",
+        "downloaded": false
+    },
+    {
+        "title": "RFP for Hosting and Network Connectivity Solution RFP for Hosting and Network Connectivity Solution",
+        "url": "https://www.cgtmse.in/Tenders/TenderDetails/1",
+        "hierarchy": [
+            "Tenders"
+        ],
+        "asset_type": "html",
+        "downloaded": false
+    }
+]

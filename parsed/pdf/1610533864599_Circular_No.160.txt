@@ -1,0 +1,61 @@
+CGTMSE Ref. No. 44/ December 31, 2018
+All Member Lending Institutions of CGTMSE
+Circular No.160 / 2018–19
+Madam / Dear Sir,
+Updating Outstanding details for
+calculation of AGF on outstanding amount
+In terms of Circular No. 139/2017-18 dated February 28, 2018, CGTMSE had
+modified the Annual Guarantee Fee (AGF) structure of calculating fee on
+outstanding loan amount instead of guaranteed amount applicable to credit
+facilities sanctioned / renewed to MSEs on or after April 01, 2018. In this connection,
+we advise that an online module has been created in the CGTMSE portal for
+capturing the outstanding amount of guaranteed loan accounts and will be
+available from January 01, 2019 till January 15, 2019. MLIs are requested to update
+all the data pertaining to outstanding amount only in the online module.
+MLIs are required to feed the outstanding amount of all eligible accounts as
+on 31st December in case of Term loans and maximum (peak outstanding) limit
+availed by the borrower/enterprise in the previous calendar year (Jan- Dec) in case
+of Working Capital Limits.
+As already advised in the aforesaid circular, the AGF will be calculated on
+the Guarantee amount in case the outstanding data is not fed / updated by the
+MLIs within the stipulated time i.e. by 15th January. Further, MLIs are also
+requested to verify / update the Loan Account Number as per Circular No. 115
+dated September 07, 2016.
+The detailed process of updating /xml upload is enclosed for your reference.
+The contents of the circular may please be brought to the notice of all your
+offices.
+Yours faithfully,
+Sd/-
+(Y Venugopal Rao)
+Dy. Chief Executive Officer
+सक्ष्ू मएव ंलघ ुउद्यम क्रेडिट गारंटी फंि ट्रस्ट(भारत सरकार एव ंडसदबी द्वारा स्थाडित)
+डसिबीएमएसएम्इडवकास केंद्र, 6 वी मंडिल,सी-11, िी-ब्लॉक, बांद्रा कुलाा कॉम्प्लेक्स। बांद्रा (िू.), मुंबई- 400 051
+Credit Guarantee Fund Trust for Micro and Small Enterprises(Set up by Government of India & SIDBI)
+SIDBI MSME Development Center, 6th Floor,C-11, G-Block, Bandra Kurla Complex, Bandra (E), Mumbai - 400051.
+info@cgtmse.in | 022-6753 1553 |  2659 7264 |  1800 222 659
+www.cgtmse.in
+
+Annexure
+Process for updating Outstanding amount in respect of Term Loan as on Dec 31st /
+peak outstanding (Jan-Dec) for Working Capital Account
+Applicable to credit facilities sanctioned / WC renewed (block of 5 yrs) to MSEs on
+or after April 01, 2018
+1. For updating the outstanding amount against each guarantee account,
+follow the path below:
+Guarantee Maintenance >> Outstanding amount entry >> Enter
+Outstanding amount
+List of eligible CGPANs along with Loan Account number and unit name will
+be displayed for updating the record against which MLIs are required to
+update the outstanding amount and tick for selection & save the record.
+2. For any modification in updated record, follow the path below:
+Guarantee Maintenance >> Outstanding amount entry >> Modify
+Outstanding amount >> Enter the appropriate CGPAN for modification >>
+Modify the outstanding amount/date and save
+
+3. For bulk upload of outstanding data, follow the path below:
+Guarantee Maintenance >> Outstanding amount entry >> Upload XLS of
+outstanding amount >> Download the excel file for the format and
+copy/paste or export the list of CGPAN in excel file by following process at
+Sr no. 1 given above >> Upload the excel file containing only 3 columns viz.
+CGPAN, outstanding amount and date of outstanding amount.
+

@@ -1,0 +1,64 @@
+Request for Empanelment [RfE]
+of
+Rating Agencies / Consulting Firms for computation of guarantee fee using Risk based Pricing Framework developed
+internally under CGS II Scheme
+(RfE No.: 01/CGTMSE/2024-25 dated June 27, 2024)
+Pre- Proposal Queries- Clarifications
+Sr.
+Clause Queries CGTMSE Remark
+No.
+1 This work would be given to the How will it be both, it could either be Work will be given on L1 basis by
+empanelled Rating Agencies / rotation or L1? calling quotations from all the
+Consultancy Firms on L1 (lowest empanelled agencies. However, not
+financial quote) and rotation basis more than 3 consecutive assignments
+will be given to the same empanelled
+agency/firm.
+2 This exercise can be undertaken Yes
+remotely?
+3 Consolidated data will be provided by CGTMSE will be the point of contact.
+CGTMSE for loss computation. There However, if required, we will set up a
+wouldn’t be a need to interact with Teams meeting between the Rating
+NBFCs for the same? Agency and the NBFC.
+4 Important Information for RFE- Sr. 10 Instructions regarding how to submit You may draw a DD/ Cheque in favor of
+Application Fee (Non-Refundable) (DD/Cheque) the application fee not 'Credit Guarantee Fund Trust for Micro
+mentioned in the RFE. Account details and Small Enterprises'
+missing.
+5 FORM F – 3- ASSIGNMENTS OF SIMILAR Can the formats provided in Form 3 and The same formats can be used
+NATURE SUCCESSFULLY COMPLETED 3A be utilized for submitting the details however, at name of project,
+FORM F – 3A- ASSIGNMENTS OF SIMILAR of empanelment credentials, or are assignment given by whom may be
+NATURE IN HAND there specific formats required for mentioned.
+disclosing empanelment on the panel of
+Banks/Financial Institutions/Statutory
+Bodies?
+6 Annexure III- Non- Disclosure Do we need to include Page Numbers in Yes
+Agreement Annexure 3, 4 and 5?
+Annexure IV- PRE- CONTRACT
+INTEGRITY PACT
+Annexure V- Deed of Indemnity
+7 Eligibility Criteria- Adequate proof for Would a signed declaration from the Award of contract letter may be
+same should be provided in form of partner suffice in place of a signed EL/ enclosed to the application.
+Signed EL/letter from client. letter from the client?
+8 Eligibility Criteria If a consulting entity has more than 7 All the criteria for eligibility need to be
+years of experience doing similar credit met for submitting the proposal.
+assessment and grading-related work
+but does not meet the Rs.500 crore net
+worth requirement (meets all other
+eligibility criteria), will it be considered
+for the bidding process?
+9 Eligibility Criteria- Clause no. 1.4 serial Whether our Empanelment’s with Yes
+no 4. “Empanelled on the panel of Banks/ FIs for Techno Economic
+Banks/ FIs/ Statutory Body” Viabilities (TEVs) can also be
+considered for the conformance.
+10 Eligibility Criteria- Clause no. 1.4 serial Whether our parent company's if the rating agency is an extended arm
+no 5 – The Rating Agency/ Consulting financials and specifically net worth can of the parent company which is in the
+Firm should have a positive net worth be considered for evaluation same line of activity, and if parent
+of at least INR 500 crore as per audited company has the net worth of INR 500
+financials of FY2024” crore, we will accept it.
+11 Eligibility Criteria- Clause no.1.4 serial Whether experience of the firm in As we have already given the method
+no 6 “Rating Agency / Consultant Firm developing models for Expected Credit to calculate the expected loss, if the
+should have experience of computing Loss (ECL) assessment can be agency has got experience, in risk
+Expected Loss for multiple Indian Public considered for evaluation evaluation, we may accept the position,
+Sector Bank / Private Sector Banks / provided they meet all other eligibility
+Foreign Banks / Financial Institutions criteria.
+/NBFCs in the last 5 years in India
+

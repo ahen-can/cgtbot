@@ -1,0 +1,154 @@
+Ref. No. CGTMSE /44/ January 19, 2022
+All Member Lending Institutions (MLIs) of CGTMSE
+Circular No.192 / 2021 – 22
+Madam / Dear Sir,
+Clarification on updating Outstanding for Working Capital Accounts
+Please refer to earlier Circular No 190/ 2021 – 22 dated January 03, 2022
+clarifying the fee generation based on outstanding amount. In this regard, we
+clarify that in case of Working Capital, the maximum outstanding will be
+restricted at guarantee amount. Frequently asked queries with respect to
+updation of outstanding for Working capital are suitably modified as per
+Annexure.
+The clarification may please be brought to the notice of all your offices.
+Yours faithfully,
+Sd/-
+(Promod Bakshi)
+Deputy General Manager
+Credit Guarantee Fund Trust for Micro and Small Enterprises (Set up by Government of India & SIDBI)
+SIDBI, Swavalamban Bhavan, 7th Floor, C-11, G-Block, Bandra Kurla Complex, Bandra (E), Mumbai - 400051.
+ 022-6753 1553 |  2659 7264 |  1800 222 659
+www.cgtmse.in
+
+Annexure I
+S No General Query Guideline / Clarification
+Working Capital (WC) account
+Present / Expected Outstanding is
+to be updated (subject to
+maximum of guarantee amount).
+1 What Outstanding is to be updated? Updated Outstanding will be
+treated as Guarantee amount and
+Fee shall be charged on such
+Outstanding only.
+No fee will be charged for NIL
+What in case outstanding is
+2 outstanding and the account will
+negligible / NIL?
+be closed.
+Fee shall be charged on last
+What in case MLI missed to update
+3 year’s outstanding / Guarantee
+outstanding?
+Amount.
+Expected Maximum Outstanding
+What outstanding to be updated may be updated for calculation of
+4
+where WC is not availed in last FY? fee amount. (subject to maximum
+of guarantee amount)
+Maximum eligible limit for claim
+5 Maximum Claim Limit shall be the outstanding on which
+fee is paid.
+Present / expected outstanding
+without deducting collateral value
+(as the collateral value will be
+In case of Hybrid Model, what
+deducted by our system from the
+6 outstanding amount is to be
+updated outstanding for
+updated?
+calculation of guarantee fee). It is
+subject to maximum of guarantee
+amount.
+Fee is calculated on derived
+outstanding by netting off
+collateral value (as provided by
+MLI) from the updated
+In case of Hybrid Model, how is the outstanding. It is subject to
+7
+fee calculated? maximum of guarantee amount.
+Derived O/s for fee generation =
+Present / expected outstanding
+less collateral value mentioned at
+the time of guarantee coverage.
+
+Fee will be charged on Guarantee
+What if the Outstanding updated / amount.
+8 derived is greater than Guarantee In case MLI need to avail higher
+amount? guarantee, it can be done so by
+enhancing the guarantee limit
+Yes.
+Can Outstanding amount be Higher
+9 Claim and fee will subject to
+than amount provided last year?
+maximum of guarantee amount.
+Term Loan (TL) account
+Principal outstanding amount as
+10 What Outstanding is to be updated?
+on 31st December.
+No fee will be charged for NIL
+What in case outstanding is
+11 outstanding and the account will
+negligible / NIL?
+be closed.
+Fee shall be charged on last
+What in case MLI missed to update
+12 year’s outstanding / Guarantee
+outstanding?
+Amount.
+Maximum eligible limit for claim
+13 Maximum Claim Limit shall be the outstanding on which
+fee is paid.
+In case of undisbursed/ partially
+If the TL is undisbursed/ partially
+disbursed TL, fee shall be
+14 disbursed, how is the AGF
+generated on Guarantee amount
+calculated?
+(including Hybrid case).
+No, in case of fully disbursed TL,
+the outstanding cannot be higher
+than outstanding updated last
+year.
+Can Outstanding amount be Higher
+15 However, in case of undisbursed/
+than amount provided last year?
+partially disbursed Term Loans,
+system will allow feeding higher
+o/s amount as compared to last
+year.
+In case of Hybrid Model, what Actual principal outstanding as on
+16 outstanding amount is to be 31st December without deducting
+updated? the collateral value.
+Fee is calculated on derived
+outstanding by netting off
+In case of Hybrid Model, how is the
+17 collateral value from the
+fee calculated?
+outstanding as provided by MLI.
+Derived outstanding for fee
+
+generation = Actual principal
+outstanding as on 31st December
+less collateral value as mentioned
+at the time of guarantee
+coverage.
+What if the Outstanding updated / Fee will be charged on
+18 derived is greater than Guarantee Outstanding or Guarantee Amount
+amount? whichever is low.
+General
+MLIs are required to update
+outstanding data every year on
+19 Data Collection frequency CGTMSE portal by January 15th or
+any such date as prescribed by
+the Trust for calculation of AGF.
+In case of Working Capital, MLI
+can apply for enhancement of
+limit/ outstanding by paying
+additional guarantee fee for the
+Can Outstanding be updated or enhanced limit.
+20
+modified after generation of AGF? In case of Term Loan, System will
+not allow any modification in
+Outstanding data after Jan 15 or
+any such date prescribed by the
+Trust or after generation of AGF.
+

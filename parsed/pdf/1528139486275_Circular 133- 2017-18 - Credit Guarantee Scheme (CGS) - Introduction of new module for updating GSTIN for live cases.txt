@@ -1,0 +1,22 @@
+4eq @a cg 3ew abf3T TRd s2R8 (ITRTT FRTBR Ua Redt &RT refua)
+Credit Guarantee Fund Trust for Micro and Small Enterprises (Set up by Govt. of India & SIDBI)
+CGTMSE
+CGTMSE Ref No./ 6072 / (44)
+November 22, 2017
+All Member Lending Institutionsof CGTMSE Circular No.133 2017-18
+Dear Sir/Madam,
+Credit Guarantee Scheme (CGS)
+Introduction of new module for updating GSTIN for live cases
+As you are aware, the Goods & Services Tax (GST) was implemented from July 01 2017 and accordingly CGTMSE started capturing GSTIN details in respect of all fresh applications from July 01_ 2017. However, it is observed that, GSTIN is not available with us in respect of cases applied for coverage prior to implementation of GST. In order to have GSTIN while raising demand for ASFIAGF 2018-19, we have created online module in CGTMSE portal whereby MLIs will have to select the branch name and GSTIN with respect to each CGPAN pertaining to their zone.
+Process for updating GSTIN is given below:
+1_ Module for updating GSTIN is available for all live cases wherever GSTIN is not previously recorded with CGTMSE. 2 . By using existing MLI ID and User ID, MLI will login and use the following path: Guarantee Maintenance_>> Updating GSTIN 3 List of live casesl CGPAN (AP Status) will appear. In case of more than 50 CGPANs, at a time only 50 CGPANs will be displayed for which GSTIN can be updated and a fresh lot of next 50 CGPANs will be displayed on updating previous displayed CGPANs. Information like Branch Name, CGPAN, Unit name will be displayed in the system 4_ Select appropriate Branch State against each CGPAN and GSTIN already in record with CGTMSE (refer Circular no 129, for submission of GST details) will be populated by the system: Select update GSTIN Number check box and Save. 3at #f2 Trust For Micro TRc} ay_ E 3 2 3 yavf 23 2 E 3 Mumbai 57 sufbx7 # 10035003, Tfo1d, ric $. #l-31, l-aiid , dFzl-gpelf djvrla, &FT (y} , %jaf - 400 051. &cil : 022-26597263/65/66/67 , +atf : 022-26597264 Nakkan Cene Gffice Ne F1802-100/4/ 1Oth Floor, Plot No. €;31, G-Block; Bandra-Kurla Complex; Bandra (Easty, Mumbai 4000 51. Tel: 022-26597263/65/66/67, Fax : 022-26597264 Visit us at WWW.cgtmse.in  Toll Free No. 1800222659
+
+2
+5_ Count on total CGPAN pending for GSTIN updation is displayed on top to keep a track on pending updations. MLIs must ensure that the count is brought to O(Zero) i.e by completing GSTIN updation for all live cases.
+MLIs are requested to update GSTIN in respect of all live CGPAN before December 25, 2017 to enable us to start the process of demand generation of AGFIASF 2018-19. Kindly note that where GSTIN is not updated for any CGPAN, CGTMSE will generate a demand based on its GSTIN number as there will be no further extension in the timeline for updation of GSTIN.
+We request you to kindly bring the contents of this Circular to the notice of all your offices.
+Yours faithfully,
+(CB_Jalgaonkar)
+Deputy General Manager
+Ja7 afez 6 Trust For Micro TR2} E 3 2 2 F Mumbai @a J upaug Sasud1a1u3
+

@@ -1,0 +1,19 @@
+CGTMSE / (44) / June 1, 2010
+All Member Lending Institutions of CGTMSE
+Dear Sir,
+Updation of Contact details of Operating Offices
+It is observed that contact details of the operating offices of Member Lending
+Institutions (MLIs) available in our online system are not being updated by the MLIs
+periodically due to which communication to these offices are not delivered. To facilitate
+updation of contact details, a separate module has been created in the online system
+to enable operating office to update details viz. Operating Offices' address, Telephone
+No., Fax No. along with STD Code, Email ID, etc. The contact details may be updated
+by using the following option in the online system:
+SysAdmin Audit ➔ Update Member Address
+Please bring the contents of this letter to the notice of all the operating offices
+of your Bank / Institution and arrange to do the needful at the earliest.
+Kindly acknowledge receipt.
+Yours faithfully,
+[P M Radhakrishnan]
+General Manager
+

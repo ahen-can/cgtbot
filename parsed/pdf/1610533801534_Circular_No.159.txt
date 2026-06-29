@@ -1,0 +1,87 @@
+CGTMSE Ref. No. 44/429 November 13, 2018
+All Member Lending Institutions of CGTMSE
+Circular No.159 / 2018–19
+Madam / Dear Sir,
+Capturing financial data in guarantee application form
+As you are aware, MLIs are required to fill the online application form for seeking
+guarantee coverage to eligible borrowers for the cases sanctioned by them. With a view
+to improve the credit guarantee processes, it has been decided to capture key information
+on financials of the borrowers/units. The fields capturing financial data based on the
+guarantee amount slab is given in the Annexure I & II. The financial data with regard to
+the slabs above ₹10 lakh is made mandatory in the system. Providing data with regard to
+the slab ₹1 lakh to ₹10 lakh is optional for the present.
+The above modifications are applicable to credit facilities sanctioned on or after
+December 01, 2018.
+The contents of the circular may please be brought to the notice of all your offices.
+Yours faithfully,
+Sd/-
+(Y Venugopal Rao)
+Dy. Chief Executive Officer
+सक्ष्ू मएव ंलघ ुउद्यम क्रेडिट गारंटी फंि ट्रस्ट(भारत सरकार एव ंडसदबी द्वारा स्थाडित)
+डसिबीएमएसएम्इडवकास केंद्र, 6 वी मंडिल,सी-11, िी-ब्लॉक, बांद्रा कुलाा कॉम्प्लेक्स। बांद्रा (िू.), मुंबई- 400 051
+Credit Guarantee Fund Trust for Micro and Small Enterprises(Set up by Government of India & SIDBI)
+SIDBI MSME Development Center, 6th Floor,C-11, G-Block, Bandra Kurla Complex, Bandra (E), Mumbai - 400051.
+info@cgtmse.in | 022-6753 1553 |  2659 7264 |  1800 222 659
+www.cgtmse.in
+
+Annexure I
+Guarantee Amount-wise requirement of financial data
+Existing Units Greenfield Units
+[Past Financials (latest audited)] [Projected Financials (1st full year of operations)]
+For FY __________ For FY __________
+₹1 Lakh- ₹10 Lakh ₹1 Lakh- ₹10 Lakh
+Sr No Particulars Sr No Particulars
+1 Operating Income 1 Operating Income
+2 Profit after Tax (PAT) 2 Profit after Tax (PAT)
+3 Networth 3 Networth
+For FY __________ For FY __________
+Above ₹10 Lakh- ₹50 Lakh Above ₹10 Lakh- ₹50 Lakh
+1 Operating Income 1 Operating Income
+2 Profit after Tax (PAT) 2 Profit after Tax (PAT)
+3 Networth 3 Networth
+4 Debt Equity Ratio (for the unit) 4 Debt Equity Ratio (for the unit)
+5 Debt Service Coverage Ratio (for TL accounts) 5 Debt Service Coverage Ratio (for TL accounts)
+6 Current ratio (for WC accounts) 6 Current ratio (for WC accounts)
+For FY __________ For FY __________
+Above ₹50 Lakh and less than ₹100 Lakh Above ₹50 Lakh and less than ₹100 Lakh
+1 Operating Income 1 Operating Income
+2 Profit after Tax (PAT) 2 Profit after Tax (PAT)
+3 Networth 3 Networth
+4 Debt Equity Ratio 4 Debt Equity Ratio
+5 Debt Service Coverage Ratio 5 Debt Service Coverage Ratio
+6 Current ratio 6 Current ratio
+7 Credit Bureau Personal Score of Chief Promoters 7 Credit Bureau Personal Score of Chief Promoters
+8 Total Assets 8 Total Assets
+
+Annexure II
+Guarantee Amount-wise requirement of financial data
+₹100 Lakh and above
+Sr No Particulars Input Values allowed
+1 Is any of the Promoter(s)/Directors/Key management personnel in the CRILC/CIBIL/RBI list of defaulters ? Yes, No
+2 Credit bureau score of key promoter & credit bureau name Numeric value between 300 to 900 & name of the bureau
+2.1 If there are multiple promoters, Credit bureau score of promoter 2 & credit bureau name Numeric value between 300 to 900 & name of the bureau
+2.2 If there are multiple promoters, Credit bureau score of promoter 3 & credit bureau name Numeric value between 300 to 900 & name of the bureau
+2.3 If there are multiple promoters, Credit bureau score of promoter 4 & credit bureau name Numeric value between 300 to 900 & name of the bureau
+2.4 If there are multiple promoters, Credit bureau score of promoter 5 & credit bureau name Numeric value between 300 to 900 & name of the bureau
+3 CIBIL MSME Rank of the firm (if available, else put NA) Value between 1 to 10
+4 Experian Commerical score (if available, else put NA) Numeric value between 300 to 900
+5 Networth of the key promoter/borrower (in Rs) Numeric value
+Promoter's contribution in the entity (in % terms)
+6 Between 0% to 100%
+(if there are multiple contributors, contribution of all equity holders to be taken into account)
+7 Group/associate entities of promoter(s) have been into NPA category in past 1 year Yes, No
+8 Promoter's experience in current/related business (in years) Numeric values between 0 to 100
+Financial information
+Sr No Latest audited financials /(projected financials for greenfield projects for 1st full year of operations) Value in INR
+1 Sales/Revenue
+2 Profit before depreciation, interest and tax (PBDIT)
+3 Interest payment
+4 Tax (current + provision) amount
+5 Total current assets
+6 Total current liabilities
+7 Total term liabilities
+8 Equity capital
+9 Preference capital
+10 Reserves and surplus
+11 Repayments due within a year (Current portion of long term debt)
+
