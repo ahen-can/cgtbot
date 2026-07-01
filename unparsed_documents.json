@@ -1,0 +1,177 @@
+{
+  "summary": {
+    "total_unparsed": 75,
+    "breakdown": {
+      "broken_downloads_already_parsed_elsewhere": 26,
+      "broken_downloads_hindi_duplicates_skip": 12,
+      "broken_downloads_truly_missing": 4,
+      "bilingual_pdfs_english_extractable": 10,
+      "hindi_only_skip": 1,
+      "office_docs_no_parser": 9,
+      "not_downloaded": 2
+    },
+    "action_needed": {
+      "re_download_missing_circulars": 4,
+      "extract_english_from_bilingual": 10,
+      "parse_office_docs": 9,
+      "total_actionable": 23
+    }
+  },
+
+  "re_download_needed": [
+    {
+      "title": "Circular no. 203- ASF remittance",
+      "url": "https://www.cgtmse.in/Default/ViewFile/?id=1693851240018_Circular no. 203- ASF remittance.pdf&path=Circular",
+      "document_family": "circular",
+      "note": "No parsed version found anywhere"
+    },
+    {
+      "title": "Circular 117",
+      "url": "https://www.cgtmse.in/Default/ViewFile/?id=1668428102673_Circular 117.pdf.png&path=Circular",
+      "document_family": "circular",
+      "note": "URL suggests PNG not PDF - may be image of circular"
+    },
+    {
+      "title": "Circular 114- 2016-17 Review of Interest cap for RRBs",
+      "url": "https://www.cgtmse.in/Default/ViewFile/?id=1528138460515_Circular 114- 2016-17 Review of Interest cap and other registration criteria of Regional Rural Banks (RRBs) as Member Lending Institutions (MLIs) of CGTMSE.pdf&path=Circular",
+      "document_family": "circular",
+      "note": "No parsed version found"
+    },
+    {
+      "title": "Circular 80- 2014-15 Review of Interest cap for RRBs",
+      "url": "https://www.cgtmse.in/Default/ViewFile/?id=1528134448281_Circular- 80- 2014-15 Review of Interest cap and other registration criteria of Regional Rural Banks (RRBs) as Member Lending Institutions (MLIs) of CGTMSE.pdf&path=Circular",
+      "document_family": "circular",
+      "note": "No parsed version found"
+    }
+  ],
+
+  "bilingual_pdfs_extract_english": [
+    {
+      "title": "Addendum to MCC Circular - Modification in claim settlement",
+      "url": "https://www.cgtmse.in/Default/ViewFile/?id=1770397832449_MCC circular Addendum - final.pdf&path=Circular",
+      "local_path": "data\\documents\\pdf\\1770397832449_MCC circular Addendum - final.pdf",
+      "document_family": "circular",
+      "extracted_chars": 1758
+    },
+    {
+      "title": "Circular 258 - TPG definition",
+      "url": "https://www.cgtmse.in/Default/ViewFile/?id=1770397860780_Circular 258 - TPG definition.pdf&path=Circular",
+      "local_path": "data\\documents\\pdf\\1770397860780_Circular 258 - TPG definition.pdf",
+      "document_family": "circular",
+      "extracted_chars": 1673
+    },
+    {
+      "title": "Circular 257 - CGS for Export credit",
+      "url": "https://www.cgtmse.in/Default/ViewFile/?id=1770397812214_Circular 257 - CGS for Export credit merged.pdf&path=Circular",
+      "local_path": "data\\documents\\pdf\\1770397812214_Circular 257 - CGS for Export credit merged.pdf",
+      "document_family": "circular",
+      "extracted_chars": 2470
+    },
+    {
+      "title": "Circular for transgender final",
+      "url": "https://www.cgtmse.in/Default/ViewFile/?id=1744103458107_Circular for transgender final.pdf&path=Circular",
+      "local_path": "data\\documents\\pdf\\1744103458107_Circular for transgender final.pdf",
+      "document_family": "circular",
+      "extracted_chars": 916
+    },
+    {
+      "title": "Mizoram Circular final",
+      "url": "https://www.cgtmse.in/Default/ViewFile/?id=1744103458107_Mizoram Circular final.pdf&path=Circular",
+      "local_path": "data\\documents\\pdf\\1744103458107_Mizoram Circular final.pdf",
+      "document_family": "circular",
+      "extracted_chars": 1955
+    },
+    {
+      "title": "Circular No. 240 - IME Circular Clarification",
+      "url": "https://www.cgtmse.in/Default/ViewFile/?id=1735064826024_Circular No. 240 - IME Circular Clarification.pdf&path=Circular",
+      "local_path": "data\\documents\\pdf\\1735064826024_Circular No. 240 - IME Circular Clarification.pdf",
+      "document_family": "circular",
+      "extracted_chars": 1114
+    },
+    {
+      "title": "Circular No. 238 2023-24_IME V2",
+      "url": "https://www.cgtmse.in/Default/ViewFile/?id=1725894129484_Circular No. 238 2023-24_IME V2.pdf&path=Circular",
+      "local_path": "data\\documents\\pdf\\1725894129484_Circular No. 238 2023-24_IME V2.pdf",
+      "document_family": "circular",
+      "extracted_chars": 1952
+    },
+    {
+      "title": "Circular No. 237_GCGS",
+      "url": "https://www.cgtmse.in/Default/ViewFile/?id=1722585565893_Circular No. 237_GCGS.pdf&path=Circular",
+      "local_path": "data\\documents\\pdf\\1722585565893_Circular No. 237_GCGS.pdf",
+      "document_family": "circular",
+      "extracted_chars": 1776
+    },
+    {
+      "title": "Circular No. 236 - CGSCL Fee Structure",
+      "url": "https://www.cgtmse.in/Default/ViewFile/?id=1706103127754_Circular No. 236 - CGSCL Fee Structure.pdf&path=Circular",
+      "local_path": "data\\documents\\pdf\\1706103127754_Circular No. 236 - CGSCL Fee Structure.pdf",
+      "document_family": "circular",
+      "extracted_chars": 1220
+    },
+    {
+      "title": "Circular No. 230",
+      "url": "https://www.cgtmse.in/Default/ViewFile/?id=1700546788908_Circular No. 230.pdf&path=Circular",
+      "local_path": "data\\documents\\pdf\\1700546788908_Circular No. 230.pdf",
+      "document_family": "circular",
+      "extracted_chars": 1449
+    }
+  ],
+
+  "office_docs_no_parser": [
+    {
+      "title": "Bank Mandate Form - Subordinate Debt Scheme",
+      "asset_type": "doc",
+      "local_path": "data\\documents\\doc\\Bank Mandate Form - CGSSD.doc",
+      "document_family": "other"
+    },
+    {
+      "title": "Undertaking - Subordinate Debt Scheme",
+      "asset_type": "docx",
+      "local_path": "data\\documents\\docx\\Undertaking - Subordinate Debt Scheme.docx",
+      "document_family": "other"
+    },
+    {
+      "title": "Information abt CGTMSE under Section 4",
+      "asset_type": "docx",
+      "local_path": "data\\documents\\docx\\Information abt CGTMSE under Section 4.docx",
+      "document_family": "other"
+    },
+    {
+      "title": "Credit Guarantee Scheme For NBFCs (CGS-II) Scheme Document",
+      "asset_type": "docx",
+      "local_path": "data\\documents\\docx\\NBFC CGS II Scheme document.docx",
+      "document_family": "scheme_document"
+    },
+    {
+      "title": "Fee Structure under CGS-II",
+      "asset_type": "xlsx",
+      "local_path": "data\\documents\\xlsx\\Fee Structure CGS - II.xlsx",
+      "document_family": "scheme_document"
+    },
+    {
+      "title": "Scheme Document - PM SVANidhi",
+      "asset_type": "docx",
+      "local_path": "data\\documents\\docx\\1607434364745_Scheme Document - PM SVANidhi.docx",
+      "document_family": "scheme_document"
+    },
+    {
+      "title": "Scheme Document CGS for Subordinate Debt",
+      "asset_type": "docx",
+      "local_path": "data\\documents\\docx\\Scheme Document_CGSSD.docx",
+      "document_family": "scheme_document"
+    },
+    {
+      "title": "List of Member Lending Institution (CGS-II)",
+      "asset_type": "docx",
+      "local_path": "data\\documents\\docx\\1744137305266_NBFC-  CGS II List of MLI.docx",
+      "document_family": "mli_list"
+    },
+    {
+      "title": "Tender - RFP for Various Activities",
+      "asset_type": "xlsx",
+      "local_path": "data\\documents\\xlsx\\1770397867684_Annexure-II.xlsx",
+      "document_family": "tender_or_rfp"
+    }
+  ]
+}

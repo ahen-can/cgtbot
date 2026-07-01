@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0" />
+<title>CGTMSE Assistant — UI 2</title>
+<link rel="stylesheet" href="/static/ui2/styles.css" />
+</head>
+<body class="theme-dark">
+  <div class="shell">
+    <aside class="sidebar">
+      <div class="side-top">
+        <div class="logo-mark" aria-hidden="true">
+          <svg viewBox="0 0 48 48" width="30" height="30">
+            <circle cx="24" cy="24" r="23" fill="url(#g1)"/>
+            <path d="M14 30c2-8 8-14 16-15-1 7-6 13-13 16-1.3.5-2.7-.1-3-1z" fill="#ffffff" opacity="0.95"/>
+            <defs>
+              <linearGradient id="g1" x1="0" y1="0" x2="48" y2="48">
+                <stop offset="0%" stop-color="#5b8def"/>
+                <stop offset="55%" stop-color="#8b5bef"/>
+                <stop offset="100%" stop-color="#f47920"/>
+              </linearGradient>
+            </defs>
+          </svg>
+        </div>
+        <div class="logo-text">
+          <div class="logo-title">CGTMSE</div>
+          <div class="logo-sub">Knowledge Assistant</div>
+        </div>
+      </div>
+
+      <nav class="side-nav" id="tabs">
+        <button class="tab active" data-tab="chat">
+          <span class="nav-icon">&#128172;</span> Policy Assistant
+        </button>
+        <button class="tab" data-tab="dashboard">
+          <span class="nav-icon">&#128202;</span> MLI Monitoring <span class="badge">Mock</span>
+        </button>
+        <button class="tab" data-tab="mli">
+          <span class="nav-icon">&#127760;</span> MLI Portal <span class="badge badge-soon">Soon</span>
+        </button>
+      </nav>
+
+      <div class="side-bottom">
+        <button class="theme-toggle" id="theme-toggle">
+          <span id="theme-icon">&#9728;</span> <span id="theme-label">Light mode</span>
+        </button>
+        <a class="ui-switch" href="/">&larr; Back to UI 1</a>
+        <div class="side-note">v1 demo &middot; UI concept 2</div>
+      </div>
+    </aside>
+
+    <main class="content">
+      <section id="panel-chat" class="panel active">
+        <div class="chat-shell">
+          <div class="chat-card">
+            <div class="messages" id="messages">
+              <div class="welcome">
+                <h1>Ask anything about CGTMSE policy</h1>
+                <p>Schemes, guarantee fees, circulars, eligibility, MLI lists, annual report figures — answered with citations.</p>
+                <div class="chips" id="chips"></div>
+              </div>
+            </div>
+            <form class="composer" id="composer">
+              <input type="text" id="question" autocomplete="off" placeholder="Ask about schemes, fees, circulars..." />
+              <button type="submit" id="send-btn">Ask</button>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <section id="panel-dashboard" class="panel">
+        <div class="dash-shell">
+          <div class="dash-banner">Illustrative data only — not connected to live MLI systems. <span id="dash-asof"></span></div>
+
+          <div class="kpi-row">
+            <div class="kpi-card">
+              <div class="kpi-label">Active MLIs</div>
+              <div class="kpi-value" id="kpi-mlis">—</div>
+            </div>
+            <div class="kpi-card">
+              <div class="kpi-label">New Borrowers (MTD)</div>
+              <div class="kpi-value" id="kpi-onboarded">—</div>
+            </div>
+            <div class="kpi-card">
+              <div class="kpi-label">Claims Lodged (MTD)</div>
+              <div class="kpi-value" id="kpi-claims">—</div>
+            </div>
+            <div class="kpi-card">
+              <div class="kpi-label">Recovery Rate</div>
+              <div class="kpi-value" id="kpi-recovery">—</div>
+            </div>
+          </div>
+
+          <div class="chart-grid">
+            <div class="chart-card">
+              <div class="chart-title">Early Warning Buckets <span class="chart-sub">missed-EMI stage</span></div>
+              <canvas id="chart-ews" height="220"></canvas>
+            </div>
+            <div class="chart-card">
+              <div class="chart-title">Claims Lodged <span class="chart-sub">last 6 months</span></div>
+              <canvas id="chart-claims" height="220"></canvas>
+            </div>
+            <div class="chart-card">
+              <div class="chart-title">New Borrowers Onboarded <span class="chart-sub">last 6 months</span></div>
+              <canvas id="chart-onboarding" height="220"></canvas>
+            </div>
+            <div class="chart-card">
+              <div class="chart-title">Recoveries <span class="chart-sub">rate % &amp; amount</span></div>
+              <canvas id="chart-recovery" height="220"></canvas>
+            </div>
+          </div>
+
+          <div class="leaderboard-card">
+            <div class="chart-title">MLI-wise Snapshot <span class="chart-sub">top 8 by active accounts</span></div>
+            <div class="table-scroll">
+              <table class="mli-table">
+                <thead>
+                  <tr><th>MLI</th><th>Active Accounts</th><th>NPA %</th><th>Claims Lodged</th><th>Recovery Rate</th></tr>
+                </thead>
+                <tbody id="mli-leaderboard-body"></tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="panel-mli" class="panel">
+        <div class="mli-shell">
+          <div class="mli-card">
+            <span class="badge badge-lg">Coming Soon</span>
+            <h2>MLI Portal Onboarding Assistant</h2>
+            <p>A dedicated assistant for Member Lending Institutions to help with day-to-day operations on CGTMSE's two operational portals:</p>
+            <ul class="mli-list">
+              <li><strong>inter.cgtmse.in</strong> — MLI/branch-level operations portal</li>
+              <li><strong>gmslive.cgtmse.in</strong> — Guarantee Management System (GMS)</li>
+            </ul>
+            <p>Planned scope includes step-by-step guidance for the borrower onboarding flow, from CGPAN generation through to DAN (Deal/Account Number) creation, plus answers to common operational queries MLI staff raise.</p>
+            <p class="mli-note">Placeholder for the v1 demo — needs portal access and internal process documentation before it can be built out.</p>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.4/dist/chart.umd.min.js"></script>
+<script src="/static/mock-data.js"></script>
+<script src="/static/app.js"></script>
+<script>
+  const themeToggle = document.getElementById("theme-toggle");
+  const themeIcon = document.getElementById("theme-icon");
+  const themeLabel = document.getElementById("theme-label");
+
+  function applyTheme(mode) {
+    document.body.classList.toggle("theme-dark", mode === "dark");
+    document.body.classList.toggle("theme-light", mode === "light");
+    themeIcon.innerHTML = mode === "dark" ? "&#9728;" : "&#9789;";
+    themeLabel.textContent = mode === "dark" ? "Light mode" : "Dark mode";
+    localStorage.setItem("cg-ui2-theme", mode);
+    if (window.renderDashboardCharts) window.renderDashboardCharts();
+  }
+
+  themeToggle.addEventListener("click", () => {
+    const next = document.body.classList.contains("theme-dark") ? "light" : "dark";
+    applyTheme(next);
+  });
+
+  applyTheme(localStorage.getItem("cg-ui2-theme") || "dark");
+</script>
+</body>
+</html>

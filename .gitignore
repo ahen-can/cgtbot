@@ -1,3 +1,9 @@
 .venv/
+,venv/
 __pycache__/
 *.pyc
+.env
+*.log
+data/
+parsed/
+artifacts/clean_text/

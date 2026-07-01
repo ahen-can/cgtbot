@@ -1,0 +1,24 @@
+{
+  "build_date": "2026-07-01",
+  "document_count": 564,
+  "review_count": 408,
+  "family_counts": {
+    "circular": 345,
+    "html_page": 81,
+    "annual_report": 29,
+    "scheme_document": 23,
+    "faq": 22,
+    "other": 17,
+    "tender_or_rfp": 17,
+    "mli_list": 7,
+    "policy": 7,
+    "rti": 7,
+    "blog": 6,
+    "guideline": 3
+  },
+  "priority_counts": {
+    "high": 490,
+    "medium": 57,
+    "low": 17
+  }
+}
