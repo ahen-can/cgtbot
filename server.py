@@ -36,13 +36,28 @@ def get_aclient() -> AsyncOpenAI:
 
 
 @app.get("/")
-def index() -> FileResponse:
-    return FileResponse("static/index.html")
+def landing() -> FileResponse:
+    return FileResponse("static/landing.html")
 
 
-@app.get("/ui2")
-def index_ui2() -> FileResponse:
-    return FileResponse("static/ui2/index.html")
+@app.get("/internal")
+def persona_internal() -> FileResponse:
+    return FileResponse("static/internal.html")
+
+
+@app.get("/mli")
+def persona_mli() -> FileResponse:
+    return FileResponse("static/mli.html")
+
+
+@app.get("/sales")
+def persona_sales() -> FileResponse:
+    return FileResponse("static/sales.html")
+
+
+@app.get("/customer")
+def persona_customer() -> FileResponse:
+    return FileResponse("static/customer.html")
 
 
 @app.get("/api/health")

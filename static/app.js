@@ -1,10 +1,7 @@
-const EXAMPLE_QUESTIONS = [
+const EXAMPLE_QUESTIONS = (typeof PERSONA_QUESTIONS !== "undefined" && PERSONA_QUESTIONS[document.body.dataset.persona]) || [
   "What is the current guarantee fee structure under CGS-I?",
   "How many Member Lending Institutions does CGTMSE have?",
-  "List all the credit guarantee schemes offered by CGTMSE",
-  "What is the guarantee coverage for women entrepreneurs?",
   "Compare CGS-I and CGS-II",
-  "Which NBFCs are registered as MLIs under CGS-II?",
 ];
 
 const messagesEl = document.getElementById("messages");
